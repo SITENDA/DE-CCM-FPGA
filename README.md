@@ -44,39 +44,27 @@ For instance, memory binding and partitioning are explicitly defined to enable p
 ---
 
 ## 📂 Repository Structure
+
+```text
 DE-CCM-FPGA/
-│
-├── CICMS/
-│ └── Software implementation of DE with Chebyshev chaos mutation
-│
-├── de-ccm-fpga/
-│ └── FPGA implementation (general optimization benchmarks)
-│ ├── Vitis HLS project
-│ ├── Vivado project
-│ └── Vitis Unified IDE project
-│
-├── de-ccm-fpga-multi-uav-planning/
-│ └── FPGA implementation applied to UAV path planning
-│ ├── HLS design
-│ ├── Vivado integration
-│ └── MPSoC deployment
-│
-├── software_impl_compared/
-│ └── MATLAB implementations of multiple optimization algorithms
-│ (PSO, DE, GA, GSA, SCA, BA, BH, etc.)
-│
+├── CICMS/                               # Software implementation of DE with Chebyshev chaos mutation
+├── de-ccm-fpga/                         # FPGA implementation (general optimization benchmarks)
+│   ├── Vitis HLS project/
+│   ├── Vivado project/
+│   └── Vitis Unified IDE project/
+├── de-ccm-fpga-multi-uav-planning/      # FPGA implementation applied to UAV path planning
+│   ├── HLS design/
+│   ├── Vivado integration/
+│   └── MPSoC deployment/
+├── software_impl_compared/              # MATLAB implementations of multiple optimization algorithms
+│   └── (PSO, DE, GA, GSA, SCA, BA, BH, and CICMS)
 ├── prep_and_visualization/
-│ ├── clean_minicom_output/
-│ │ └── FPGA output decoding, analysis, and statistics generation
-│ │
-│ └── openstreetmap_data/
-│ └── Data acquisition and preprocessing for UAV path planning
-│
+│   ├── clean_minicom_output/            # FPGA output decoding, analysis, and statistics generation
+│   └── openstreetmap_data/              # Data acquisition and preprocessing for UAV path planning
 └── LICENSE
 
-
-
 ---
+
 
 ## 🔬 1. Software Implementation (CICMS)
 
