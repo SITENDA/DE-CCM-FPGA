@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autopilotfilemapping:AutoPilotFileMapping xmlns:autopilotfilemapping="www.autoesl.com/autopilotfilemapping">
+  <source>
+    <originFiles name="CalculateConnectivity.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/CalculateConnectivity.cpp"/>
+    <originFiles name="CalculateConnectivity.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/CalculateConnectivity.h"/>
+    <originFiles name="CalculateFitness.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/CalculateFitness.cpp"/>
+    <originFiles name="CalculateFitness.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/CalculateFitness.h"/>
+    <originFiles name="CalculateMultiObjectiveFitness.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/CalculateMultiObjectiveFitness.cpp"/>
+    <originFiles name="CalculateMultiObjectiveFitness.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/CalculateMultiObjectiveFitness.h"/>
+    <originFiles name="CalculateSmoothness.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/CalculateSmoothness.cpp"/>
+    <originFiles name="CalculateSmoothness.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/CalculateSmoothness.h"/>
+    <originFiles name="GenerateIndividual.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/GenerateIndividual.cpp"/>
+    <originFiles name="GenerateIndividual.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/GenerateIndividual.h"/>
+    <originFiles name="bind_memories.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/bind_memories.cpp"/>
+    <originFiles name="bind_memories.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/bind_memories.h"/>
+    <originFiles name="de_cheb_chaos_uav_plan.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/de_cheb_chaos_uav_plan.cpp"/>
+    <originFiles name="de_cheb_chaos_uav_plan.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/de_cheb_chaos_uav_plan.h"/>
+    <originFiles name="debug_tag.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/debug_tag.h"/>
+    <originFiles name="env_memory.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/env_memory.cpp"/>
+    <originFiles name="env_memory.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/env_memory.h"/>
+    <originFiles name="initialize_population.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/initialize_population.cpp"/>
+    <originFiles name="initialize_population.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/initialize_population.h"/>
+    <originFiles name="load_environment_from_stream.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/load_environment_from_stream.cpp"/>
+    <originFiles name="load_environment_from_stream.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/load_environment_from_stream.h"/>
+    <originFiles name="mutation_engine.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/mutation_engine.cpp"/>
+    <originFiles name="mutation_engine.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/mutation_engine.h"/>
+    <originFiles name="random_sequence_generator.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/random_sequence_generator.cpp"/>
+    <originFiles name="random_sequence_generator.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/random_sequence_generator.h"/>
+    <originFiles name="stream_data_out.cpp" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/stream_data_out.cpp"/>
+    <originFiles name="stream_data_out.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/stream_data_out.h"/>
+    <originFiles name="uav_debug_types.h" path="/home/amos/final_uav_version/hls/de_cheb_chaos_uav_plan_multi_2-vitis_hls/uav_debug_types.h"/>
+  </source>
+  <testbench/>
+</autopilotfilemapping:AutoPilotFileMapping>

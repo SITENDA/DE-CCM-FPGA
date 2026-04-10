@@ -1,0 +1,27 @@
+\documentclass{article}
+\usepackage{amsmath}
+\begin{document}
+
+\section*{Table: Statistical comparison of optimization results for Schwefel 2.22 at population size 20. The FPGA implementation is reported as DE-CCM-FPGA.}
+
+\begin{center}
+\begin{tabular}{|l|r|r|r|r|r|}
+\hline
+Algorithm & Mean & Best & Std & Mean Time & $p$-value \\
+\hline
+PSO & 7.67147e-01 & 0.469 & 0.281 & 0.035 & 1.57052e-04 \\
+DE & 2.88880e-08 & 0.000 & 0.000 & 0.314 & 1.57052e-04 \\
+GA & 1.73951e+00 & 1.057 & 0.519 & 0.396 & 1.57052e-04 \\
+GSA & -4.06257e-07 & -0.000 & 0.000 & 0.282 & 4.49692e-01 \\
+BA & 1.56015e+07 & 82.888 & 44308306.958 & 0.092 & 1.57052e-04 \\
+BH & 2.89178e-03 & 0.001 & 0.002 & 0.055 & 1.57052e-04 \\
+SCA & 5.41322e-05 & 0.000 & 0.000 & 0.133 & 1.57052e-04 \\
+CICMS & 4.76145e-10 & 0.000 & 0.000 & 0.578 & 1.57052e-04 \\
+DE-CCM-FPGA & 0.00000e+00 & 0.000 & 0.000 & 0.063 & -- \\
+\hline
+\end{tabular}
+\end{center}
+
+\textbf{Table:} Statistical comparison of optimization results for Schwefel 2.22 at population size 20. The FPGA implementation is reported as DE-CCM-FPGA.
+
+\end{document}

@@ -1,0 +1,15 @@
+set(CMAKE_HOST_SYSTEM "Linux-6.8.0-106-generic")
+set(CMAKE_HOST_SYSTEM_NAME "Linux")
+set(CMAKE_HOST_SYSTEM_VERSION "6.8.0-106-generic")
+set(CMAKE_HOST_SYSTEM_PROCESSOR "x86_64")
+
+include("/home/amos/final_uav_version/vitis/de_cheb_chaos_uav_plan_multi_2-vitis/design_1_wrapper/zynqmp_fsbl/zynqmp_fsbl_bsp/cortexa53_toolchain.cmake")
+
+set(CMAKE_SYSTEM "Generic")
+set(CMAKE_SYSTEM_NAME "Generic")
+set(CMAKE_SYSTEM_VERSION "")
+set(CMAKE_SYSTEM_PROCESSOR "cortexa53")
+
+set(CMAKE_CROSSCOMPILING "TRUE")
+
+set(CMAKE_SYSTEM_LOADED 1)

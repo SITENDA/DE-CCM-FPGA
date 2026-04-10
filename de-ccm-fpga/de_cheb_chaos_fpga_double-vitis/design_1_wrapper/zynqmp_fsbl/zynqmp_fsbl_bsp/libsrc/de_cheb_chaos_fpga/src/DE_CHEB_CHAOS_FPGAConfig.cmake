@@ -1,0 +1,4 @@
+set(DRIVER_INSTANCES "de_cheb_chaos_fpga@80010000")
+set(DRIVER_PROP_0_LIST "xlnx,de-cheb-chaos-fpga-1.0;0x80010000")
+set(DRIVER_OPTPROP_0_LIST "")
+list(APPEND TOTAL_DRIVER_PROP_LIST DRIVER_PROP_0_LIST)

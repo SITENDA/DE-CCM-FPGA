@@ -1,0 +1,3533 @@
+{
+  "Top": "de_cheb_chaos_fpga",
+  "RtlTop": "de_cheb_chaos_fpga",
+  "RtlPrefix": "",
+  "RtlSubPrefix": "de_cheb_chaos_fpga_",
+  "SourceLanguage": "cpp",
+  "HostMachineBits": "64",
+  "FunctionProtocol": "ap_ctrl_hs",
+  "ResetStyle": "control",
+  "Target": {
+    "Family": "zynquplus",
+    "Device": "xczu5ev",
+    "Package": "-sfvc784",
+    "Speed": "-1-i",
+    "Triple": "fpga64-xilinx-none"
+  },
+  "Args": {
+    "out_stream": {
+      "index": "0",
+      "direction": "out",
+      "srcType": "stream<hls::axis<ap_uint<64>, 0, 0, 0, '8', false>, 0>&",
+      "srcSize": "128",
+      "hwRefs": [{
+          "type": "interface",
+          "interface": "out_stream",
+          "name": "",
+          "usage": "data",
+          "direction": "out"
+        }]
+    },
+    "parent_pop": {
+      "index": "1",
+      "direction": "inout",
+      "srcType": "*",
+      "srcSize": "32",
+      "hwRefs": [
+        {
+          "type": "interface",
+          "interface": "parent_pop_PORTA",
+          "name": "",
+          "usage": "data",
+          "direction": "inout"
+        },
+        {
+          "type": "interface",
+          "interface": "parent_pop_PORTB",
+          "name": "",
+          "usage": "data",
+          "direction": "inout"
+        }
+      ]
+    },
+    "mutant_pop": {
+      "index": "2",
+      "direction": "out",
+      "srcType": "*",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "interface",
+          "interface": "mutant_pop_PORTA",
+          "name": "",
+          "usage": "data",
+          "direction": "out"
+        }]
+    },
+    "trial_pop": {
+      "index": "3",
+      "direction": "inout",
+      "srcType": "*",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "interface",
+          "interface": "trial_pop_PORTA",
+          "name": "",
+          "usage": "data",
+          "direction": "inout"
+        }]
+    },
+    "parent_cost": {
+      "index": "4",
+      "direction": "inout",
+      "srcType": "*",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "interface",
+          "interface": "parent_cost_PORTA",
+          "name": "",
+          "usage": "data",
+          "direction": "inout"
+        }]
+    },
+    "trial_cost": {
+      "index": "5",
+      "direction": "out",
+      "srcType": "*",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "interface",
+          "interface": "trial_cost_PORTA",
+          "name": "",
+          "usage": "data",
+          "direction": "out"
+        }]
+    },
+    "lb": {
+      "index": "6",
+      "direction": "unused",
+      "srcType": "*",
+      "srcSize": "32",
+      "hwRefs": [
+        {
+          "type": "interface",
+          "interface": "lb_PORTA",
+          "name": "",
+          "usage": "data",
+          "direction": "unused"
+        },
+        {
+          "type": "interface",
+          "interface": "lb_PORTB",
+          "name": "",
+          "usage": "data",
+          "direction": "unused"
+        }
+      ]
+    },
+    "ub": {
+      "index": "7",
+      "direction": "unused",
+      "srcType": "*",
+      "srcSize": "32",
+      "hwRefs": [
+        {
+          "type": "interface",
+          "interface": "ub_PORTA",
+          "name": "",
+          "usage": "data",
+          "direction": "unused"
+        },
+        {
+          "type": "interface",
+          "interface": "ub_PORTB",
+          "name": "",
+          "usage": "data",
+          "direction": "unused"
+        }
+      ]
+    },
+    "chaos_seq": {
+      "index": "8",
+      "direction": "in",
+      "srcType": "*",
+      "srcSize": "64",
+      "hwRefs": [{
+          "type": "interface",
+          "interface": "chaos_seq_PORTA",
+          "name": "",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "num_dimensions": {
+      "index": "9",
+      "direction": "in",
+      "srcType": "unsigned int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_CTRL_BUS",
+          "name": "num_dimensions",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "population_size": {
+      "index": "10",
+      "direction": "in",
+      "srcType": "unsigned int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_CTRL_BUS",
+          "name": "population_size",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "max_generations": {
+      "index": "11",
+      "direction": "in",
+      "srcType": "unsigned int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_CTRL_BUS",
+          "name": "max_generations",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "words_per_pkt": {
+      "index": "12",
+      "direction": "in",
+      "srcType": "unsigned int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_CTRL_BUS",
+          "name": "words_per_pkt",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "run_seed": {
+      "index": "13",
+      "direction": "in",
+      "srcType": "unsigned int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_CTRL_BUS",
+          "name": "run_seed",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "func_id": {
+      "index": "14",
+      "direction": "in",
+      "srcType": "unsigned int",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_CTRL_BUS",
+          "name": "func_id",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "beta_min": {
+      "index": "15",
+      "direction": "in",
+      "srcType": "float",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_CTRL_BUS",
+          "name": "beta_min",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "beta_max": {
+      "index": "16",
+      "direction": "in",
+      "srcType": "float",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_CTRL_BUS",
+          "name": "beta_max",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "pCR": {
+      "index": "17",
+      "direction": "in",
+      "srcType": "float",
+      "srcSize": "32",
+      "hwRefs": [{
+          "type": "register",
+          "interface": "s_axi_CTRL_BUS",
+          "name": "pCR",
+          "usage": "data",
+          "direction": "in"
+        }]
+    }
+  },
+  "HlsSolution": {
+    "FlowTarget": "vivado",
+    "ConfigTcl": [
+      "config_export -format=ip_catalog",
+      "config_export -rtl=verilog"
+    ],
+    "ProfileOption": "0",
+    "ProfileType": "none",
+    "KernelName": "de_cheb_chaos_fpga"
+  },
+  "ClockInfo": {
+    "ClockName": "ap_clk",
+    "ClockPeriod": "10",
+    "Uncertainty": "2.7",
+    "IsCombinational": "0",
+    "II": "undef",
+    "Latency": "undef"
+  },
+  "Xdc": {"OocClocks": ["create_clock -name ap_clk -period 10.000 [get_ports ap_clk]"]},
+  "Ipx": {
+    "Vendor": "xilinx.com",
+    "Library": "hls",
+    "Name": "de_cheb_chaos_fpga",
+    "Version": "1.0",
+    "DisplayName": "De_cheb_chaos_fpga",
+    "Revision": "2114503846",
+    "Description": "An IP generated by Vitis HLS",
+    "Taxonomy": "\/VITIS_HLS_IP",
+    "AutoFamilySupport": "",
+    "ZipFile": "xilinx_com_hls_de_cheb_chaos_fpga_1_0.zip"
+  },
+  "Files": {
+    "CSource": [
+      "..\/de_chebyshev_chaos_hls_funcs.h",
+      "..\/de_chebyshev_chaos_hls_funcs.cpp",
+      "..\/de_cheb_chaos_fpga.h",
+      "..\/de_cheb_chaos_fpga.cpp"
+    ],
+    "TestBench": ["..\/de_cheb_chaos_fpga-tb.cpp"],
+    "Vhdl": [
+      "impl\/vhdl\/de_cheb_chaos_fpga_ctlz_30_30_1_0.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_ctlz_32_32_1_0.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_CTRL_BUS_s_axi.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_ackley.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_rastr.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_rosen.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_sch12_inner.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_sch221.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_sch222.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_sphere.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_init_writeback_VITIS_LOOP_94_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_set_bounds_loop.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_131_2.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_141_3.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_164_4.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_181_5.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_216_6.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_235_7.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_259_8.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_287_9.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_fadd_32ns_32ns_32_4_no_dsp_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_faddfsub_32ns_32ns_32_5_full_dsp_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_fcmp_32ns_32ns_1_2_no_dsp_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_fdiv_32ns_32ns_32_10_no_dsp_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_fexp_32ns_32ns_32_8_full_dsp_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_flow_control_loop_pipe_sequential_init.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_fmul_32ns_32ns_32_4_max_dsp_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_fptrunc_64ns_32_2_no_dsp_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_fsqrt_32ns_32ns_32_10_no_dsp_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_func_list_ROM_AUTO_1R.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_global_best_vec_RAM_AUTO_1R1W.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_initialize_population.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_ackley.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_rastr.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_rosen.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_sch12_inner.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_sch221.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_sch222.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_sphere.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_initialize_population_Pipeline_init_pop_loop_VITIS_LOOP_298_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_initialize_population_Pipeline_VITIS_LOOP_328_2.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_mac_muladd_12s_12s_12ns_12_4_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_mul_7ns_12s_12_1_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_mul_12s_12s_12_1_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_mul_15ns_15ns_30_1_0.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_mul_15ns_15s_30_1_0.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_mul_23s_22ns_45_1_0.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_mul_30s_29ns_58_1_0.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_mul_31ns_31ns_62_1_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_mul_32ns_32ns_64_1_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_mul_32s_32s_32_1_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_mul_80s_24ns_80_1_0.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_parent_matrix_RAM_AUTO_1R1W.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_rand_indices_RAM_AUTO_1R1W.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_Rand_Seq_Integer.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_Rand_Seq_Integer_Pipeline_VITIS_LOOP_245_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_regslice_both.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sin_or_cos_float_s.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sin_or_cos_float_s_ref_4oPi_table_100_ROM_1P_LUTRAM_1R.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sin_or_cos_float_s_second_order_float_sin_cos_K0_ROM_1P_LUTRAM_1R.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sin_or_cos_float_s_second_order_float_sin_cos_K1_ROM_1P_LUTRAM_1R.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sin_or_cos_float_s_second_order_float_sin_cos_K2_ROM_1P_LUTRAM_1R.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sitofp_32ns_32_4_no_dsp_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sparsemux_15_32_3_1_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sparsemux_17_3_1_1_0.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sparsemux_17_3_32_1_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sparsemux_17_7_3_1_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sparsemux_17_7_4_1_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sparsemux_17_7_5_1_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_sparsemux_33_4_1_1_0.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_trial_vec_RAM_AUTO_1R1W.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_uitofp_32ns_32_4_no_dsp_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_urem_32ns_32ns_32_36_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga_urem_32ns_32ns_32_36_seq_1.vhd",
+      "impl\/vhdl\/de_cheb_chaos_fpga.vhd"
+    ],
+    "Verilog": [
+      "impl\/verilog\/de_cheb_chaos_fpga_ctlz_30_30_1_0.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_ctlz_32_32_1_0.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_CTRL_BUS_s_axi.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_ackley.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_rastr.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_rosen.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_sch12_inner.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_sch221.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_sch222.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_func_sphere.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_init_writeback_VITIS_LOOP_94_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_set_bounds_loop.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_131_2.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_141_3.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_164_4.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_181_5.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_216_6.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_235_7.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_259_8.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_287_9.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_fadd_32ns_32ns_32_4_no_dsp_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_faddfsub_32ns_32ns_32_5_full_dsp_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_fcmp_32ns_32ns_1_2_no_dsp_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_fdiv_32ns_32ns_32_10_no_dsp_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_fexp_32ns_32ns_32_8_full_dsp_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_flow_control_loop_pipe_sequential_init.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_fmul_32ns_32ns_32_4_max_dsp_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_fptrunc_64ns_32_2_no_dsp_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_fsqrt_32ns_32ns_32_10_no_dsp_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_func_list_ROM_AUTO_1R.dat",
+      "impl\/verilog\/de_cheb_chaos_fpga_func_list_ROM_AUTO_1R.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_global_best_vec_RAM_AUTO_1R1W.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_hls_deadlock_idx0_monitor.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_hls_deadlock_kernel_monitor_top.vh",
+      "impl\/verilog\/de_cheb_chaos_fpga_initialize_population.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_ackley.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_rastr.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_rosen.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_sch12_inner.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_sch221.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_sch222.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_initialize_population_Pipeline_func_sphere.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_initialize_population_Pipeline_init_pop_loop_VITIS_LOOP_298_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_initialize_population_Pipeline_VITIS_LOOP_328_2.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_mac_muladd_12s_12s_12ns_12_4_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_mul_7ns_12s_12_1_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_mul_12s_12s_12_1_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_mul_15ns_15ns_30_1_0.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_mul_15ns_15s_30_1_0.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_mul_23s_22ns_45_1_0.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_mul_30s_29ns_58_1_0.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_mul_31ns_31ns_62_1_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_mul_32ns_32ns_64_1_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_mul_32s_32s_32_1_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_mul_80s_24ns_80_1_0.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_parent_matrix_RAM_AUTO_1R1W.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_rand_indices_RAM_AUTO_1R1W.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_Rand_Seq_Integer.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_Rand_Seq_Integer_Pipeline_VITIS_LOOP_245_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_regslice_both.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sin_or_cos_float_s.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sin_or_cos_float_s_ref_4oPi_table_100_ROM_1P_LUTRAM_1R.dat",
+      "impl\/verilog\/de_cheb_chaos_fpga_sin_or_cos_float_s_ref_4oPi_table_100_ROM_1P_LUTRAM_1R.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sin_or_cos_float_s_second_order_float_sin_cos_K0_ROM_1P_LUTRAM_1R.dat",
+      "impl\/verilog\/de_cheb_chaos_fpga_sin_or_cos_float_s_second_order_float_sin_cos_K0_ROM_1P_LUTRAM_1R.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sin_or_cos_float_s_second_order_float_sin_cos_K1_ROM_1P_LUTRAM_1R.dat",
+      "impl\/verilog\/de_cheb_chaos_fpga_sin_or_cos_float_s_second_order_float_sin_cos_K1_ROM_1P_LUTRAM_1R.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sin_or_cos_float_s_second_order_float_sin_cos_K2_ROM_1P_LUTRAM_1R.dat",
+      "impl\/verilog\/de_cheb_chaos_fpga_sin_or_cos_float_s_second_order_float_sin_cos_K2_ROM_1P_LUTRAM_1R.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sitofp_32ns_32_4_no_dsp_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sparsemux_15_32_3_1_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sparsemux_17_3_1_1_0.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sparsemux_17_3_32_1_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sparsemux_17_7_3_1_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sparsemux_17_7_4_1_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sparsemux_17_7_5_1_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_sparsemux_33_4_1_1_0.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_trial_vec_RAM_AUTO_1R1W.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_uitofp_32ns_32_4_no_dsp_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_urem_32ns_32ns_32_36_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga_urem_32ns_32ns_32_36_seq_1.v",
+      "impl\/verilog\/de_cheb_chaos_fpga.v"
+    ],
+    "SwDriver": [
+      "impl\/misc\/drivers\/de_cheb_chaos_fpga_v1_0\/data\/de_cheb_chaos_fpga.mdd",
+      "impl\/misc\/drivers\/de_cheb_chaos_fpga_v1_0\/data\/de_cheb_chaos_fpga.tcl",
+      "impl\/misc\/drivers\/de_cheb_chaos_fpga_v1_0\/data\/de_cheb_chaos_fpga.yaml",
+      "impl\/misc\/drivers\/de_cheb_chaos_fpga_v1_0\/src\/CMakeLists.txt",
+      "impl\/misc\/drivers\/de_cheb_chaos_fpga_v1_0\/src\/Makefile",
+      "impl\/misc\/drivers\/de_cheb_chaos_fpga_v1_0\/src\/xde_cheb_chaos_fpga.c",
+      "impl\/misc\/drivers\/de_cheb_chaos_fpga_v1_0\/src\/xde_cheb_chaos_fpga.h",
+      "impl\/misc\/drivers\/de_cheb_chaos_fpga_v1_0\/src\/xde_cheb_chaos_fpga_hw.h",
+      "impl\/misc\/drivers\/de_cheb_chaos_fpga_v1_0\/src\/xde_cheb_chaos_fpga_linux.c",
+      "impl\/misc\/drivers\/de_cheb_chaos_fpga_v1_0\/src\/xde_cheb_chaos_fpga_sinit.c"
+    ],
+    "IpMisc": ["impl\/misc\/logo.png"],
+    "Subcore": [
+      "impl\/misc\/de_cheb_chaos_fpga_fadd_32ns_32ns_32_4_no_dsp_1_ip.tcl",
+      "impl\/misc\/de_cheb_chaos_fpga_faddfsub_32ns_32ns_32_5_full_dsp_1_ip.tcl",
+      "impl\/misc\/de_cheb_chaos_fpga_fcmp_32ns_32ns_1_2_no_dsp_1_ip.tcl",
+      "impl\/misc\/de_cheb_chaos_fpga_fdiv_32ns_32ns_32_10_no_dsp_1_ip.tcl",
+      "impl\/misc\/de_cheb_chaos_fpga_fexp_32ns_32ns_32_8_full_dsp_1_ip.tcl",
+      "impl\/misc\/de_cheb_chaos_fpga_fmul_32ns_32ns_32_4_max_dsp_1_ip.tcl",
+      "impl\/misc\/de_cheb_chaos_fpga_fptrunc_64ns_32_2_no_dsp_1_ip.tcl",
+      "impl\/misc\/de_cheb_chaos_fpga_fsqrt_32ns_32ns_32_10_no_dsp_1_ip.tcl",
+      "impl\/misc\/de_cheb_chaos_fpga_sitofp_32ns_32_4_no_dsp_1_ip.tcl",
+      "impl\/misc\/de_cheb_chaos_fpga_uitofp_32ns_32_4_no_dsp_1_ip.tcl"
+    ],
+    "CsynthXml": "syn\/report\/csynth.xml",
+    "DebugDir": ".debug",
+    "KernelXml": ".autopilot\/db\/kernel.internal.xml",
+    "Xo": "",
+    "XoHlsDir": "",
+    "ProtoInst": [".debug\/de_cheb_chaos_fpga.protoinst"]
+  },
+  "SubcoreInfo": {
+    "HasXpmMemory": false,
+    "HasClockedDsp": false,
+    "Ip": [
+      {
+        "Name": "de_cheb_chaos_fpga_fadd_32ns_32ns_32_4_no_dsp_1_ip",
+        "Vlnv": "xilinx.com:ip:floating_point:7.1",
+        "Params": "CONFIG.a_precision_type Single CONFIG.a_tuser_width 1 CONFIG.add_sub_value Add CONFIG.b_tuser_width 1 CONFIG.c_a_exponent_width 8 CONFIG.c_a_fraction_width 24 CONFIG.c_compare_operation Programmable CONFIG.c_has_divide_by_zero false CONFIG.c_has_invalid_op false CONFIG.c_has_overflow false CONFIG.c_has_underflow false CONFIG.c_latency 2 CONFIG.c_mult_usage No_Usage CONFIG.c_optimization Speed_Optimized CONFIG.c_rate 1 CONFIG.c_result_exponent_width 8 CONFIG.c_result_fraction_width 24 CONFIG.component_name de_cheb_chaos_fpga_fadd_32ns_32ns_32_4_no_dsp_1_ip CONFIG.flow_control NonBlocking CONFIG.has_a_tlast false CONFIG.has_a_tuser false CONFIG.has_aclken true CONFIG.has_aresetn false CONFIG.has_b_tlast false CONFIG.has_b_tuser false CONFIG.has_operation_tlast false CONFIG.has_operation_tuser false CONFIG.has_result_tready false CONFIG.maximum_latency false CONFIG.operation_tuser_width 1 CONFIG.operation_type Add_Subtract CONFIG.result_precision_type Single CONFIG.result_tlast_behv Null"
+      },
+      {
+        "Name": "de_cheb_chaos_fpga_faddfsub_32ns_32ns_32_5_full_dsp_1_ip",
+        "Vlnv": "xilinx.com:ip:floating_point:7.1",
+        "Params": "CONFIG.a_precision_type Single CONFIG.a_tuser_width 1 CONFIG.add_sub_value Both CONFIG.b_tuser_width 1 CONFIG.c_a_exponent_width 8 CONFIG.c_a_fraction_width 24 CONFIG.c_compare_operation Programmable CONFIG.c_has_divide_by_zero false CONFIG.c_has_invalid_op false CONFIG.c_has_overflow false CONFIG.c_has_underflow false CONFIG.c_latency 3 CONFIG.c_mult_usage Full_Usage CONFIG.c_optimization Speed_Optimized CONFIG.c_rate 1 CONFIG.c_result_exponent_width 8 CONFIG.c_result_fraction_width 24 CONFIG.component_name de_cheb_chaos_fpga_faddfsub_32ns_32ns_32_5_full_dsp_1_ip CONFIG.flow_control NonBlocking CONFIG.has_a_tlast false CONFIG.has_a_tuser false CONFIG.has_aclken true CONFIG.has_aresetn false CONFIG.has_b_tlast false CONFIG.has_b_tuser false CONFIG.has_operation_tlast false CONFIG.has_operation_tuser false CONFIG.has_result_tready false CONFIG.maximum_latency false CONFIG.operation_tuser_width 1 CONFIG.operation_type Add_Subtract CONFIG.result_precision_type Single CONFIG.result_tlast_behv Null"
+      },
+      {
+        "Name": "de_cheb_chaos_fpga_fcmp_32ns_32ns_1_2_no_dsp_1_ip",
+        "Vlnv": "xilinx.com:ip:floating_point:7.1",
+        "Params": "CONFIG.a_precision_type Single CONFIG.a_tuser_width 1 CONFIG.add_sub_value Both CONFIG.b_tuser_width 1 CONFIG.c_a_exponent_width 8 CONFIG.c_a_fraction_width 24 CONFIG.c_compare_operation Programmable CONFIG.c_has_divide_by_zero false CONFIG.c_has_invalid_op false CONFIG.c_has_overflow false CONFIG.c_has_underflow false CONFIG.c_latency 0 CONFIG.c_mult_usage No_Usage CONFIG.c_optimization Speed_Optimized CONFIG.c_rate 1 CONFIG.c_result_exponent_width 1 CONFIG.c_result_fraction_width 0 CONFIG.component_name de_cheb_chaos_fpga_fcmp_32ns_32ns_1_2_no_dsp_1_ip CONFIG.flow_control NonBlocking CONFIG.has_a_tlast false CONFIG.has_a_tuser false CONFIG.has_aclken false CONFIG.has_aresetn false CONFIG.has_b_tlast false CONFIG.has_b_tuser false CONFIG.has_operation_tlast false CONFIG.has_operation_tuser false CONFIG.has_result_tready false CONFIG.maximum_latency false CONFIG.operation_tuser_width 1 CONFIG.operation_type Compare CONFIG.result_precision_type Single CONFIG.result_tlast_behv Null"
+      },
+      {
+        "Name": "de_cheb_chaos_fpga_fdiv_32ns_32ns_32_10_no_dsp_1_ip",
+        "Vlnv": "xilinx.com:ip:floating_point:7.1",
+        "Params": "CONFIG.a_precision_type Single CONFIG.a_tuser_width 1 CONFIG.add_sub_value Both CONFIG.b_tuser_width 1 CONFIG.c_a_exponent_width 8 CONFIG.c_a_fraction_width 24 CONFIG.c_compare_operation Programmable CONFIG.c_has_divide_by_zero false CONFIG.c_has_invalid_op false CONFIG.c_has_overflow false CONFIG.c_has_underflow false CONFIG.c_latency 8 CONFIG.c_mult_usage No_Usage CONFIG.c_optimization Speed_Optimized CONFIG.c_rate 1 CONFIG.c_result_exponent_width 8 CONFIG.c_result_fraction_width 24 CONFIG.component_name de_cheb_chaos_fpga_fdiv_32ns_32ns_32_10_no_dsp_1_ip CONFIG.flow_control NonBlocking CONFIG.has_a_tlast false CONFIG.has_a_tuser false CONFIG.has_aclken true CONFIG.has_aresetn false CONFIG.has_b_tlast false CONFIG.has_b_tuser false CONFIG.has_operation_tlast false CONFIG.has_operation_tuser false CONFIG.has_result_tready false CONFIG.maximum_latency false CONFIG.operation_tuser_width 1 CONFIG.operation_type Divide CONFIG.result_precision_type Single CONFIG.result_tlast_behv Null"
+      },
+      {
+        "Name": "de_cheb_chaos_fpga_fexp_32ns_32ns_32_8_full_dsp_1_ip",
+        "Vlnv": "xilinx.com:ip:floating_point:7.1",
+        "Params": "CONFIG.a_precision_type Single CONFIG.a_tuser_width 1 CONFIG.add_sub_value Both CONFIG.b_tuser_width 1 CONFIG.c_a_exponent_width 8 CONFIG.c_a_fraction_width 24 CONFIG.c_compare_operation Programmable CONFIG.c_has_divide_by_zero false CONFIG.c_has_invalid_op false CONFIG.c_has_overflow false CONFIG.c_has_underflow false CONFIG.c_latency 6 CONFIG.c_mult_usage Full_Usage CONFIG.c_optimization Speed_Optimized CONFIG.c_rate 1 CONFIG.c_result_exponent_width 8 CONFIG.c_result_fraction_width 24 CONFIG.component_name de_cheb_chaos_fpga_fexp_32ns_32ns_32_8_full_dsp_1_ip CONFIG.flow_control NonBlocking CONFIG.has_a_tlast false CONFIG.has_a_tuser false CONFIG.has_aclken true CONFIG.has_aresetn false CONFIG.has_b_tlast false CONFIG.has_b_tuser false CONFIG.has_operation_tlast false CONFIG.has_operation_tuser false CONFIG.has_result_tready false CONFIG.maximum_latency false CONFIG.operation_tuser_width 1 CONFIG.operation_type Exponential CONFIG.result_precision_type Single CONFIG.result_tlast_behv Null"
+      },
+      {
+        "Name": "de_cheb_chaos_fpga_fmul_32ns_32ns_32_4_max_dsp_1_ip",
+        "Vlnv": "xilinx.com:ip:floating_point:7.1",
+        "Params": "CONFIG.a_precision_type Single CONFIG.a_tuser_width 1 CONFIG.add_sub_value Both CONFIG.b_tuser_width 1 CONFIG.c_a_exponent_width 8 CONFIG.c_a_fraction_width 24 CONFIG.c_compare_operation Programmable CONFIG.c_has_divide_by_zero false CONFIG.c_has_invalid_op false CONFIG.c_has_overflow false CONFIG.c_has_underflow false CONFIG.c_latency 2 CONFIG.c_mult_usage Max_Usage CONFIG.c_optimization Speed_Optimized CONFIG.c_rate 1 CONFIG.c_result_exponent_width 8 CONFIG.c_result_fraction_width 24 CONFIG.component_name de_cheb_chaos_fpga_fmul_32ns_32ns_32_4_max_dsp_1_ip CONFIG.flow_control NonBlocking CONFIG.has_a_tlast false CONFIG.has_a_tuser false CONFIG.has_aclken true CONFIG.has_aresetn false CONFIG.has_b_tlast false CONFIG.has_b_tuser false CONFIG.has_operation_tlast false CONFIG.has_operation_tuser false CONFIG.has_result_tready false CONFIG.maximum_latency false CONFIG.operation_tuser_width 1 CONFIG.operation_type Multiply CONFIG.result_precision_type Single CONFIG.result_tlast_behv Null"
+      },
+      {
+        "Name": "de_cheb_chaos_fpga_fptrunc_64ns_32_2_no_dsp_1_ip",
+        "Vlnv": "xilinx.com:ip:floating_point:7.1",
+        "Params": "CONFIG.a_precision_type Double CONFIG.a_tuser_width 1 CONFIG.add_sub_value Both CONFIG.b_tuser_width 1 CONFIG.c_a_exponent_width 11 CONFIG.c_a_fraction_width 53 CONFIG.c_compare_operation Programmable CONFIG.c_has_divide_by_zero false CONFIG.c_has_invalid_op false CONFIG.c_has_overflow false CONFIG.c_has_underflow false CONFIG.c_latency 0 CONFIG.c_mult_usage No_Usage CONFIG.c_optimization Speed_Optimized CONFIG.c_rate 1 CONFIG.c_result_exponent_width 8 CONFIG.c_result_fraction_width 24 CONFIG.component_name de_cheb_chaos_fpga_fptrunc_64ns_32_2_no_dsp_1_ip CONFIG.flow_control NonBlocking CONFIG.has_a_tlast false CONFIG.has_a_tuser false CONFIG.has_aclken false CONFIG.has_aresetn false CONFIG.has_b_tlast false CONFIG.has_b_tuser false CONFIG.has_operation_tlast false CONFIG.has_operation_tuser false CONFIG.has_result_tready false CONFIG.maximum_latency false CONFIG.operation_tuser_width 1 CONFIG.operation_type Float_to_Float CONFIG.result_precision_type Single CONFIG.result_tlast_behv Null"
+      },
+      {
+        "Name": "de_cheb_chaos_fpga_fsqrt_32ns_32ns_32_10_no_dsp_1_ip",
+        "Vlnv": "xilinx.com:ip:floating_point:7.1",
+        "Params": "CONFIG.a_precision_type Single CONFIG.a_tuser_width 1 CONFIG.add_sub_value Both CONFIG.b_tuser_width 1 CONFIG.c_a_exponent_width 8 CONFIG.c_a_fraction_width 24 CONFIG.c_compare_operation Programmable CONFIG.c_has_divide_by_zero false CONFIG.c_has_invalid_op false CONFIG.c_has_overflow false CONFIG.c_has_underflow false CONFIG.c_latency 8 CONFIG.c_mult_usage No_Usage CONFIG.c_optimization Speed_Optimized CONFIG.c_rate 1 CONFIG.c_result_exponent_width 8 CONFIG.c_result_fraction_width 24 CONFIG.component_name de_cheb_chaos_fpga_fsqrt_32ns_32ns_32_10_no_dsp_1_ip CONFIG.flow_control NonBlocking CONFIG.has_a_tlast false CONFIG.has_a_tuser false CONFIG.has_aclken true CONFIG.has_aresetn false CONFIG.has_b_tlast false CONFIG.has_b_tuser false CONFIG.has_operation_tlast false CONFIG.has_operation_tuser false CONFIG.has_result_tready false CONFIG.maximum_latency false CONFIG.operation_tuser_width 1 CONFIG.operation_type Square_Root CONFIG.result_precision_type Single CONFIG.result_tlast_behv Null"
+      },
+      {
+        "Name": "de_cheb_chaos_fpga_sitofp_32ns_32_4_no_dsp_1_ip",
+        "Vlnv": "xilinx.com:ip:floating_point:7.1",
+        "Params": "CONFIG.a_precision_type Custom CONFIG.a_tuser_width 1 CONFIG.add_sub_value Both CONFIG.b_tuser_width 1 CONFIG.c_a_exponent_width 32 CONFIG.c_a_fraction_width 0 CONFIG.c_compare_operation Programmable CONFIG.c_has_divide_by_zero false CONFIG.c_has_invalid_op false CONFIG.c_has_overflow false CONFIG.c_has_underflow false CONFIG.c_latency 2 CONFIG.c_mult_usage No_Usage CONFIG.c_optimization Speed_Optimized CONFIG.c_rate 1 CONFIG.c_result_exponent_width 8 CONFIG.c_result_fraction_width 24 CONFIG.component_name de_cheb_chaos_fpga_sitofp_32ns_32_4_no_dsp_1_ip CONFIG.flow_control NonBlocking CONFIG.has_a_tlast false CONFIG.has_a_tuser false CONFIG.has_aclken true CONFIG.has_aresetn false CONFIG.has_b_tlast false CONFIG.has_b_tuser false CONFIG.has_operation_tlast false CONFIG.has_operation_tuser false CONFIG.has_result_tready false CONFIG.maximum_latency false CONFIG.operation_tuser_width 1 CONFIG.operation_type Fixed_to_Float CONFIG.result_precision_type Single CONFIG.result_tlast_behv Null"
+      },
+      {
+        "Name": "de_cheb_chaos_fpga_uitofp_32ns_32_4_no_dsp_1_ip",
+        "Vlnv": "xilinx.com:ip:floating_point:7.1",
+        "Params": "CONFIG.a_precision_type Uint32 CONFIG.a_tuser_width 1 CONFIG.add_sub_value Both CONFIG.b_tuser_width 1 CONFIG.c_a_exponent_width 32 CONFIG.c_a_fraction_width 0 CONFIG.c_compare_operation Programmable CONFIG.c_has_divide_by_zero false CONFIG.c_has_invalid_op false CONFIG.c_has_overflow false CONFIG.c_has_underflow false CONFIG.c_latency 2 CONFIG.c_mult_usage No_Usage CONFIG.c_optimization Speed_Optimized CONFIG.c_rate 1 CONFIG.c_result_exponent_width 8 CONFIG.c_result_fraction_width 24 CONFIG.component_name de_cheb_chaos_fpga_uitofp_32ns_32_4_no_dsp_1_ip CONFIG.flow_control NonBlocking CONFIG.has_a_tlast false CONFIG.has_a_tuser false CONFIG.has_aclken true CONFIG.has_aresetn false CONFIG.has_b_tlast false CONFIG.has_b_tuser false CONFIG.has_operation_tlast false CONFIG.has_operation_tuser false CONFIG.has_result_tready false CONFIG.maximum_latency false CONFIG.operation_tuser_width 1 CONFIG.operation_type Fixed_to_Float CONFIG.result_precision_type Single CONFIG.result_tlast_behv Null"
+      }
+    ]
+  },
+  "Interfaces": {
+    "s_axi_CTRL_BUS": {
+      "type": "axi4lite",
+      "busTypeName": "aximm",
+      "mode": "slave",
+      "dataWidth": "32",
+      "addrWidth": "7",
+      "portPrefix": "s_axi_CTRL_BUS_",
+      "paramPrefix": "C_S_AXI_CTRL_BUS_",
+      "ports": [
+        "s_axi_CTRL_BUS_ARADDR",
+        "s_axi_CTRL_BUS_ARREADY",
+        "s_axi_CTRL_BUS_ARVALID",
+        "s_axi_CTRL_BUS_AWADDR",
+        "s_axi_CTRL_BUS_AWREADY",
+        "s_axi_CTRL_BUS_AWVALID",
+        "s_axi_CTRL_BUS_BREADY",
+        "s_axi_CTRL_BUS_BRESP",
+        "s_axi_CTRL_BUS_BVALID",
+        "s_axi_CTRL_BUS_RDATA",
+        "s_axi_CTRL_BUS_RREADY",
+        "s_axi_CTRL_BUS_RRESP",
+        "s_axi_CTRL_BUS_RVALID",
+        "s_axi_CTRL_BUS_WDATA",
+        "s_axi_CTRL_BUS_WREADY",
+        "s_axi_CTRL_BUS_WSTRB",
+        "s_axi_CTRL_BUS_WVALID"
+      ],
+      "registers": [
+        {
+          "offset": "0x00",
+          "name": "CTRL",
+          "access": "RW",
+          "description": "Control signals",
+          "range": "32",
+          "fields": [
+            {
+              "offset": "0",
+              "width": "1",
+              "name": "AP_START",
+              "access": "RW",
+              "description": "Control signal Register for 'ap_start'."
+            },
+            {
+              "offset": "1",
+              "width": "1",
+              "name": "AP_DONE",
+              "access": "R",
+              "description": "Control signal Register for 'ap_done'."
+            },
+            {
+              "offset": "2",
+              "width": "1",
+              "name": "AP_IDLE",
+              "access": "R",
+              "description": "Control signal Register for 'ap_idle'."
+            },
+            {
+              "offset": "3",
+              "width": "1",
+              "name": "AP_READY",
+              "access": "R",
+              "description": "Control signal Register for 'ap_ready'."
+            },
+            {
+              "offset": "4",
+              "width": "3",
+              "name": "RESERVED_1",
+              "access": "R",
+              "description": "Reserved.  0s on read."
+            },
+            {
+              "offset": "7",
+              "width": "1",
+              "name": "AUTO_RESTART",
+              "access": "RW",
+              "description": "Control signal Register for 'auto_restart'."
+            },
+            {
+              "offset": "8",
+              "width": "1",
+              "name": "RESERVED_2",
+              "access": "R",
+              "description": "Reserved.  0s on read."
+            },
+            {
+              "offset": "9",
+              "width": "1",
+              "name": "INTERRUPT",
+              "access": "R",
+              "description": "Control signal Register for 'interrupt'."
+            },
+            {
+              "offset": "10",
+              "width": "22",
+              "name": "RESERVED_3",
+              "access": "R",
+              "description": "Reserved.  0s on read."
+            }
+          ]
+        },
+        {
+          "offset": "0x04",
+          "name": "GIER",
+          "access": "RW",
+          "description": "Global Interrupt Enable Register",
+          "range": "32",
+          "fields": [
+            {
+              "offset": "0",
+              "width": "1",
+              "name": "Enable",
+              "access": "RW",
+              "description": "Master enable for the device interrupt output to the system interrupt controller: 0 = Disabled, 1 = Enabled"
+            },
+            {
+              "offset": "1",
+              "width": "31",
+              "name": "RESERVED",
+              "access": "R",
+              "description": "Reserved.  0s on read."
+            }
+          ]
+        },
+        {
+          "offset": "0x08",
+          "name": "IP_IER",
+          "access": "RW",
+          "description": "IP Interrupt Enable Register",
+          "range": "32",
+          "fields": [
+            {
+              "offset": "0",
+              "width": "1",
+              "name": "CHAN0_INT_EN",
+              "access": "RW",
+              "description": "Enable Channel 0 (ap_done) Interrupt.  0 = Disabled, 1 = Enabled."
+            },
+            {
+              "offset": "1",
+              "width": "1",
+              "name": "CHAN1_INT_EN",
+              "access": "RW",
+              "description": "Enable Channel 1 (ap_ready) Interrupt.  0 = Disabled, 1 = Enabled."
+            },
+            {
+              "offset": "2",
+              "width": "30",
+              "name": "RESERVED_0",
+              "access": "R",
+              "description": "Reserved.  0s on read."
+            }
+          ]
+        },
+        {
+          "offset": "0x0c",
+          "name": "IP_ISR",
+          "access": "RW",
+          "description": "IP Interrupt Status Register",
+          "range": "32",
+          "fields": [
+            {
+              "offset": "0",
+              "width": "1",
+              "name": "CHAN0_INT_ST",
+              "access": "RTOW",
+              "description": "Channel 0 (ap_done) Interrupt Status. 0 = No Channel 0 interrupt, 1 = Channel 0 interrupt."
+            },
+            {
+              "offset": "1",
+              "width": "1",
+              "name": "CHAN1_INT_ST",
+              "access": "RTOW",
+              "description": "Channel 1 (ap_ready) Interrupt Status. 0 = No Channel 1 interrupt, 1 = Channel 1 interrupt."
+            },
+            {
+              "offset": "2",
+              "width": "30",
+              "name": "RESERVED_0",
+              "access": "R",
+              "description": "Reserved.  0s on read."
+            }
+          ]
+        },
+        {
+          "offset": "0x10",
+          "name": "num_dimensions",
+          "access": "W",
+          "description": "Data signal of num_dimensions",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "num_dimensions",
+              "access": "W",
+              "description": "Bit 31 to 0 of num_dimensions"
+            }]
+        },
+        {
+          "offset": "0x18",
+          "name": "population_size",
+          "access": "W",
+          "description": "Data signal of population_size",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "population_size",
+              "access": "W",
+              "description": "Bit 31 to 0 of population_size"
+            }]
+        },
+        {
+          "offset": "0x20",
+          "name": "max_generations",
+          "access": "W",
+          "description": "Data signal of max_generations",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "max_generations",
+              "access": "W",
+              "description": "Bit 31 to 0 of max_generations"
+            }]
+        },
+        {
+          "offset": "0x28",
+          "name": "words_per_pkt",
+          "access": "W",
+          "description": "Data signal of words_per_pkt",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "words_per_pkt",
+              "access": "W",
+              "description": "Bit 31 to 0 of words_per_pkt"
+            }]
+        },
+        {
+          "offset": "0x30",
+          "name": "run_seed",
+          "access": "W",
+          "description": "Data signal of run_seed",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "run_seed",
+              "access": "W",
+              "description": "Bit 31 to 0 of run_seed"
+            }]
+        },
+        {
+          "offset": "0x38",
+          "name": "func_id",
+          "access": "W",
+          "description": "Data signal of func_id",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "func_id",
+              "access": "W",
+              "description": "Bit 31 to 0 of func_id"
+            }]
+        },
+        {
+          "offset": "0x40",
+          "name": "beta_min",
+          "access": "W",
+          "description": "Data signal of beta_min",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "beta_min",
+              "access": "W",
+              "description": "Bit 31 to 0 of beta_min"
+            }]
+        },
+        {
+          "offset": "0x48",
+          "name": "beta_max",
+          "access": "W",
+          "description": "Data signal of beta_max",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "beta_max",
+              "access": "W",
+              "description": "Bit 31 to 0 of beta_max"
+            }]
+        },
+        {
+          "offset": "0x50",
+          "name": "pCR",
+          "access": "W",
+          "description": "Data signal of pCR",
+          "range": "32",
+          "fields": [{
+              "offset": "0",
+              "width": "32",
+              "name": "pCR",
+              "access": "W",
+              "description": "Bit 31 to 0 of pCR"
+            }]
+        }
+      ],
+      "constraints": [
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "16",
+          "argName": "num_dimensions"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "24",
+          "argName": "population_size"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "32",
+          "argName": "max_generations"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "40",
+          "argName": "words_per_pkt"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "48",
+          "argName": "run_seed"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "56",
+          "argName": "func_id"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "64",
+          "argName": "beta_min"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "72",
+          "argName": "beta_max"
+        },
+        {
+          "constraint_type": "pragma interface",
+          "mode": "s_axilite",
+          "register_option": "0",
+          "offset": "80",
+          "argName": "pCR"
+        }
+      ]
+    },
+    "ap_clk": {
+      "type": "clock",
+      "busTypeName": "clock",
+      "mode": "slave",
+      "busParams": {
+        "ASSOCIATED_BUSIF": "s_axi_CTRL_BUS:out_stream",
+        "ASSOCIATED_RESET": "ap_rst_n"
+      },
+      "portMap": {"ap_clk": "CLK"},
+      "ports": ["ap_clk"]
+    },
+    "ap_rst_n": {
+      "type": "reset",
+      "busTypeName": "reset",
+      "mode": "slave",
+      "busParams": {"POLARITY": "ACTIVE_LOW"},
+      "portMap": {"ap_rst_n": "RST"},
+      "ports": ["ap_rst_n"]
+    },
+    "interrupt": {
+      "type": "interrupt",
+      "busTypeName": "interrupt",
+      "mode": "master",
+      "dataWidth": "1",
+      "busParams": {"SENSITIVITY": "LEVEL_HIGH"},
+      "portMap": {"interrupt": "INTERRUPT"},
+      "ports": ["interrupt"]
+    },
+    "out_stream": {
+      "type": "axi4stream",
+      "busTypeName": "axis",
+      "mode": "master",
+      "direction": "out",
+      "dataWidth": "64",
+      "portPrefix": "out_stream_",
+      "ports": [
+        "out_stream_TDATA",
+        "out_stream_TKEEP",
+        "out_stream_TLAST",
+        "out_stream_TREADY",
+        "out_stream_TSTRB",
+        "out_stream_TVALID"
+      ],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "axis",
+          "register_option": "1",
+          "register_mode": "both",
+          "argName": "out_stream"
+        }]
+    },
+    "parent_pop_PORTA": {
+      "type": "bram",
+      "busTypeName": "bram",
+      "mode": "master",
+      "direction": "inout",
+      "dataWidth": "32",
+      "addrWidth": "32",
+      "portPrefix": "parent_pop_",
+      "busParams": {
+        "MASTER_TYPE": "BRAM_CTRL",
+        "MEM_SIZE": "12000",
+        "MEM_WIDTH": "32",
+        "MEM_ADDRESS_MODE": "BYTE_ADDRESS",
+        "READ_LATENCY": "1"
+      },
+      "portMap": {
+        "parent_pop_Addr_A": "ADDR",
+        "parent_pop_EN_A": "EN",
+        "parent_pop_WEN_A": "WE",
+        "parent_pop_Din_A": "DIN",
+        "parent_pop_Dout_A": "DOUT",
+        "parent_pop_Clk_A": "CLK",
+        "parent_pop_Rst_A": "RST"
+      },
+      "ports": [
+        "parent_pop_Addr_A",
+        "parent_pop_Clk_A",
+        "parent_pop_Din_A",
+        "parent_pop_Dout_A",
+        "parent_pop_EN_A",
+        "parent_pop_Rst_A",
+        "parent_pop_WEN_A"
+      ],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "bram",
+          "register_option": "0",
+          "argName": "parent_pop"
+        }]
+    },
+    "parent_pop_PORTB": {
+      "type": "bram",
+      "busTypeName": "bram",
+      "mode": "master",
+      "direction": "inout",
+      "dataWidth": "32",
+      "addrWidth": "32",
+      "portPrefix": "parent_pop_",
+      "busParams": {
+        "MASTER_TYPE": "BRAM_CTRL",
+        "MEM_SIZE": "12000",
+        "MEM_WIDTH": "32",
+        "MEM_ADDRESS_MODE": "BYTE_ADDRESS",
+        "READ_LATENCY": "1"
+      },
+      "portMap": {
+        "parent_pop_Addr_B": "ADDR",
+        "parent_pop_EN_B": "EN",
+        "parent_pop_WEN_B": "WE",
+        "parent_pop_Din_B": "DIN",
+        "parent_pop_Dout_B": "DOUT",
+        "parent_pop_Clk_B": "CLK",
+        "parent_pop_Rst_B": "RST"
+      },
+      "ports": [
+        "parent_pop_Addr_B",
+        "parent_pop_Clk_B",
+        "parent_pop_Din_B",
+        "parent_pop_Dout_B",
+        "parent_pop_EN_B",
+        "parent_pop_Rst_B",
+        "parent_pop_WEN_B"
+      ],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "bram",
+          "register_option": "0",
+          "argName": "parent_pop"
+        }]
+    },
+    "mutant_pop_PORTA": {
+      "type": "bram",
+      "busTypeName": "bram",
+      "mode": "master",
+      "direction": "inout",
+      "dataWidth": "32",
+      "addrWidth": "32",
+      "portPrefix": "mutant_pop_",
+      "busParams": {
+        "MASTER_TYPE": "BRAM_CTRL",
+        "MEM_SIZE": "12000",
+        "MEM_WIDTH": "32",
+        "MEM_ADDRESS_MODE": "BYTE_ADDRESS",
+        "READ_LATENCY": "1"
+      },
+      "portMap": {
+        "mutant_pop_Addr_A": "ADDR",
+        "mutant_pop_EN_A": "EN",
+        "mutant_pop_WEN_A": "WE",
+        "mutant_pop_Din_A": "DIN",
+        "mutant_pop_Dout_A": "DOUT",
+        "mutant_pop_Clk_A": "CLK",
+        "mutant_pop_Rst_A": "RST"
+      },
+      "ports": [
+        "mutant_pop_Addr_A",
+        "mutant_pop_Clk_A",
+        "mutant_pop_Din_A",
+        "mutant_pop_Dout_A",
+        "mutant_pop_EN_A",
+        "mutant_pop_Rst_A",
+        "mutant_pop_WEN_A"
+      ],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "bram",
+          "register_option": "0",
+          "argName": "mutant_pop"
+        }]
+    },
+    "trial_pop_PORTA": {
+      "type": "bram",
+      "busTypeName": "bram",
+      "mode": "master",
+      "direction": "inout",
+      "dataWidth": "32",
+      "addrWidth": "32",
+      "portPrefix": "trial_pop_",
+      "busParams": {
+        "MASTER_TYPE": "BRAM_CTRL",
+        "MEM_SIZE": "12000",
+        "MEM_WIDTH": "32",
+        "MEM_ADDRESS_MODE": "BYTE_ADDRESS",
+        "READ_LATENCY": "1"
+      },
+      "portMap": {
+        "trial_pop_Addr_A": "ADDR",
+        "trial_pop_EN_A": "EN",
+        "trial_pop_WEN_A": "WE",
+        "trial_pop_Din_A": "DIN",
+        "trial_pop_Dout_A": "DOUT",
+        "trial_pop_Clk_A": "CLK",
+        "trial_pop_Rst_A": "RST"
+      },
+      "ports": [
+        "trial_pop_Addr_A",
+        "trial_pop_Clk_A",
+        "trial_pop_Din_A",
+        "trial_pop_Dout_A",
+        "trial_pop_EN_A",
+        "trial_pop_Rst_A",
+        "trial_pop_WEN_A"
+      ],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "bram",
+          "register_option": "0",
+          "argName": "trial_pop"
+        }]
+    },
+    "parent_cost_PORTA": {
+      "type": "bram",
+      "busTypeName": "bram",
+      "mode": "master",
+      "direction": "inout",
+      "dataWidth": "32",
+      "addrWidth": "32",
+      "portPrefix": "parent_cost_",
+      "busParams": {
+        "MASTER_TYPE": "BRAM_CTRL",
+        "MEM_SIZE": "400",
+        "MEM_WIDTH": "32",
+        "MEM_ADDRESS_MODE": "BYTE_ADDRESS",
+        "READ_LATENCY": "1"
+      },
+      "portMap": {
+        "parent_cost_Addr_A": "ADDR",
+        "parent_cost_EN_A": "EN",
+        "parent_cost_WEN_A": "WE",
+        "parent_cost_Din_A": "DIN",
+        "parent_cost_Dout_A": "DOUT",
+        "parent_cost_Clk_A": "CLK",
+        "parent_cost_Rst_A": "RST"
+      },
+      "ports": [
+        "parent_cost_Addr_A",
+        "parent_cost_Clk_A",
+        "parent_cost_Din_A",
+        "parent_cost_Dout_A",
+        "parent_cost_EN_A",
+        "parent_cost_Rst_A",
+        "parent_cost_WEN_A"
+      ],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "bram",
+          "register_option": "0",
+          "argName": "parent_cost"
+        }]
+    },
+    "trial_cost_PORTA": {
+      "type": "bram",
+      "busTypeName": "bram",
+      "mode": "master",
+      "direction": "inout",
+      "dataWidth": "32",
+      "addrWidth": "32",
+      "portPrefix": "trial_cost_",
+      "busParams": {
+        "MASTER_TYPE": "BRAM_CTRL",
+        "MEM_SIZE": "400",
+        "MEM_WIDTH": "32",
+        "MEM_ADDRESS_MODE": "BYTE_ADDRESS",
+        "READ_LATENCY": "1"
+      },
+      "portMap": {
+        "trial_cost_Addr_A": "ADDR",
+        "trial_cost_EN_A": "EN",
+        "trial_cost_WEN_A": "WE",
+        "trial_cost_Din_A": "DIN",
+        "trial_cost_Dout_A": "DOUT",
+        "trial_cost_Clk_A": "CLK",
+        "trial_cost_Rst_A": "RST"
+      },
+      "ports": [
+        "trial_cost_Addr_A",
+        "trial_cost_Clk_A",
+        "trial_cost_Din_A",
+        "trial_cost_Dout_A",
+        "trial_cost_EN_A",
+        "trial_cost_Rst_A",
+        "trial_cost_WEN_A"
+      ],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "bram",
+          "register_option": "0",
+          "argName": "trial_cost"
+        }]
+    },
+    "lb_PORTA": {
+      "type": "bram",
+      "busTypeName": "bram",
+      "mode": "master",
+      "direction": "inout",
+      "dataWidth": "32",
+      "addrWidth": "32",
+      "portPrefix": "lb_",
+      "busParams": {
+        "MASTER_TYPE": "BRAM_CTRL",
+        "MEM_SIZE": "120",
+        "MEM_WIDTH": "32",
+        "MEM_ADDRESS_MODE": "BYTE_ADDRESS",
+        "READ_LATENCY": "1"
+      },
+      "portMap": {
+        "lb_Addr_A": "ADDR",
+        "lb_EN_A": "EN",
+        "lb_WEN_A": "WE",
+        "lb_Din_A": "DIN",
+        "lb_Dout_A": "DOUT",
+        "lb_Clk_A": "CLK",
+        "lb_Rst_A": "RST"
+      },
+      "ports": [
+        "lb_Addr_A",
+        "lb_Clk_A",
+        "lb_Din_A",
+        "lb_Dout_A",
+        "lb_EN_A",
+        "lb_Rst_A",
+        "lb_WEN_A"
+      ],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "bram",
+          "register_option": "0",
+          "argName": "lb"
+        }]
+    },
+    "lb_PORTB": {
+      "type": "bram",
+      "busTypeName": "bram",
+      "mode": "master",
+      "direction": "inout",
+      "dataWidth": "32",
+      "addrWidth": "32",
+      "portPrefix": "lb_",
+      "busParams": {
+        "MASTER_TYPE": "BRAM_CTRL",
+        "MEM_SIZE": "120",
+        "MEM_WIDTH": "32",
+        "MEM_ADDRESS_MODE": "BYTE_ADDRESS",
+        "READ_LATENCY": "1"
+      },
+      "portMap": {
+        "lb_Addr_B": "ADDR",
+        "lb_EN_B": "EN",
+        "lb_WEN_B": "WE",
+        "lb_Din_B": "DIN",
+        "lb_Dout_B": "DOUT",
+        "lb_Clk_B": "CLK",
+        "lb_Rst_B": "RST"
+      },
+      "ports": [
+        "lb_Addr_B",
+        "lb_Clk_B",
+        "lb_Din_B",
+        "lb_Dout_B",
+        "lb_EN_B",
+        "lb_Rst_B",
+        "lb_WEN_B"
+      ],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "bram",
+          "register_option": "0",
+          "argName": "lb"
+        }]
+    },
+    "ub_PORTA": {
+      "type": "bram",
+      "busTypeName": "bram",
+      "mode": "master",
+      "direction": "inout",
+      "dataWidth": "32",
+      "addrWidth": "32",
+      "portPrefix": "ub_",
+      "busParams": {
+        "MASTER_TYPE": "BRAM_CTRL",
+        "MEM_SIZE": "120",
+        "MEM_WIDTH": "32",
+        "MEM_ADDRESS_MODE": "BYTE_ADDRESS",
+        "READ_LATENCY": "1"
+      },
+      "portMap": {
+        "ub_Addr_A": "ADDR",
+        "ub_EN_A": "EN",
+        "ub_WEN_A": "WE",
+        "ub_Din_A": "DIN",
+        "ub_Dout_A": "DOUT",
+        "ub_Clk_A": "CLK",
+        "ub_Rst_A": "RST"
+      },
+      "ports": [
+        "ub_Addr_A",
+        "ub_Clk_A",
+        "ub_Din_A",
+        "ub_Dout_A",
+        "ub_EN_A",
+        "ub_Rst_A",
+        "ub_WEN_A"
+      ],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "bram",
+          "register_option": "0",
+          "argName": "ub"
+        }]
+    },
+    "ub_PORTB": {
+      "type": "bram",
+      "busTypeName": "bram",
+      "mode": "master",
+      "direction": "inout",
+      "dataWidth": "32",
+      "addrWidth": "32",
+      "portPrefix": "ub_",
+      "busParams": {
+        "MASTER_TYPE": "BRAM_CTRL",
+        "MEM_SIZE": "120",
+        "MEM_WIDTH": "32",
+        "MEM_ADDRESS_MODE": "BYTE_ADDRESS",
+        "READ_LATENCY": "1"
+      },
+      "portMap": {
+        "ub_Addr_B": "ADDR",
+        "ub_EN_B": "EN",
+        "ub_WEN_B": "WE",
+        "ub_Din_B": "DIN",
+        "ub_Dout_B": "DOUT",
+        "ub_Clk_B": "CLK",
+        "ub_Rst_B": "RST"
+      },
+      "ports": [
+        "ub_Addr_B",
+        "ub_Clk_B",
+        "ub_Din_B",
+        "ub_Dout_B",
+        "ub_EN_B",
+        "ub_Rst_B",
+        "ub_WEN_B"
+      ],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "bram",
+          "register_option": "0",
+          "argName": "ub"
+        }]
+    },
+    "chaos_seq_PORTA": {
+      "type": "bram",
+      "busTypeName": "bram",
+      "mode": "master",
+      "direction": "inout",
+      "dataWidth": "64",
+      "addrWidth": "32",
+      "portPrefix": "chaos_seq_",
+      "busParams": {
+        "MASTER_TYPE": "BRAM_CTRL",
+        "MEM_SIZE": "8192",
+        "MEM_WIDTH": "64",
+        "MEM_ADDRESS_MODE": "BYTE_ADDRESS",
+        "READ_LATENCY": "1"
+      },
+      "portMap": {
+        "chaos_seq_Addr_A": "ADDR",
+        "chaos_seq_EN_A": "EN",
+        "chaos_seq_WEN_A": "WE",
+        "chaos_seq_Din_A": "DIN",
+        "chaos_seq_Dout_A": "DOUT",
+        "chaos_seq_Clk_A": "CLK",
+        "chaos_seq_Rst_A": "RST"
+      },
+      "ports": [
+        "chaos_seq_Addr_A",
+        "chaos_seq_Clk_A",
+        "chaos_seq_Din_A",
+        "chaos_seq_Dout_A",
+        "chaos_seq_EN_A",
+        "chaos_seq_Rst_A",
+        "chaos_seq_WEN_A"
+      ],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "bram",
+          "register_option": "0",
+          "argName": "chaos_seq"
+        }]
+    }
+  },
+  "RtlPorts": {
+    "s_axi_CTRL_BUS_AWVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "s_axi_CTRL_BUS_AWREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "s_axi_CTRL_BUS_AWADDR": {
+      "dir": "in",
+      "width": "7"
+    },
+    "s_axi_CTRL_BUS_WVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "s_axi_CTRL_BUS_WREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "s_axi_CTRL_BUS_WDATA": {
+      "dir": "in",
+      "width": "32"
+    },
+    "s_axi_CTRL_BUS_WSTRB": {
+      "dir": "in",
+      "width": "4"
+    },
+    "s_axi_CTRL_BUS_ARVALID": {
+      "dir": "in",
+      "width": "1"
+    },
+    "s_axi_CTRL_BUS_ARREADY": {
+      "dir": "out",
+      "width": "1"
+    },
+    "s_axi_CTRL_BUS_ARADDR": {
+      "dir": "in",
+      "width": "7"
+    },
+    "s_axi_CTRL_BUS_RVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "s_axi_CTRL_BUS_RREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "s_axi_CTRL_BUS_RDATA": {
+      "dir": "out",
+      "width": "32"
+    },
+    "s_axi_CTRL_BUS_RRESP": {
+      "dir": "out",
+      "width": "2"
+    },
+    "s_axi_CTRL_BUS_BVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "s_axi_CTRL_BUS_BREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "s_axi_CTRL_BUS_BRESP": {
+      "dir": "out",
+      "width": "2"
+    },
+    "ap_clk": {
+      "dir": "in",
+      "width": "1"
+    },
+    "ap_rst_n": {
+      "dir": "in",
+      "width": "1"
+    },
+    "interrupt": {
+      "dir": "out",
+      "width": "1"
+    },
+    "out_stream_TDATA": {
+      "dir": "out",
+      "width": "64"
+    },
+    "out_stream_TVALID": {
+      "dir": "out",
+      "width": "1"
+    },
+    "out_stream_TREADY": {
+      "dir": "in",
+      "width": "1"
+    },
+    "out_stream_TLAST": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "out_stream_TKEEP": {
+      "dir": "out",
+      "width": "8"
+    },
+    "out_stream_TSTRB": {
+      "dir": "out",
+      "width": "8"
+    },
+    "parent_pop_Addr_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "parent_pop_EN_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "parent_pop_WEN_A": {
+      "dir": "out",
+      "width": "4"
+    },
+    "parent_pop_Din_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "parent_pop_Dout_A": {
+      "dir": "in",
+      "width": "32"
+    },
+    "parent_pop_Clk_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "parent_pop_Rst_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "parent_pop_Addr_B": {
+      "dir": "out",
+      "width": "32"
+    },
+    "parent_pop_EN_B": {
+      "dir": "out",
+      "width": "1"
+    },
+    "parent_pop_WEN_B": {
+      "dir": "out",
+      "width": "4"
+    },
+    "parent_pop_Din_B": {
+      "dir": "out",
+      "width": "32"
+    },
+    "parent_pop_Dout_B": {
+      "dir": "in",
+      "width": "32"
+    },
+    "parent_pop_Clk_B": {
+      "dir": "out",
+      "width": "1"
+    },
+    "parent_pop_Rst_B": {
+      "dir": "out",
+      "width": "1"
+    },
+    "mutant_pop_Addr_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "mutant_pop_EN_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "mutant_pop_WEN_A": {
+      "dir": "out",
+      "width": "4"
+    },
+    "mutant_pop_Din_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "mutant_pop_Dout_A": {
+      "dir": "in",
+      "width": "32"
+    },
+    "mutant_pop_Clk_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "mutant_pop_Rst_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "trial_pop_Addr_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "trial_pop_EN_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "trial_pop_WEN_A": {
+      "dir": "out",
+      "width": "4"
+    },
+    "trial_pop_Din_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "trial_pop_Dout_A": {
+      "dir": "in",
+      "width": "32"
+    },
+    "trial_pop_Clk_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "trial_pop_Rst_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "parent_cost_Addr_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "parent_cost_EN_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "parent_cost_WEN_A": {
+      "dir": "out",
+      "width": "4"
+    },
+    "parent_cost_Din_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "parent_cost_Dout_A": {
+      "dir": "in",
+      "width": "32"
+    },
+    "parent_cost_Clk_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "parent_cost_Rst_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "trial_cost_Addr_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "trial_cost_EN_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "trial_cost_WEN_A": {
+      "dir": "out",
+      "width": "4"
+    },
+    "trial_cost_Din_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "trial_cost_Dout_A": {
+      "dir": "in",
+      "width": "32"
+    },
+    "trial_cost_Clk_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "trial_cost_Rst_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "lb_Addr_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "lb_EN_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "lb_WEN_A": {
+      "dir": "out",
+      "width": "4"
+    },
+    "lb_Din_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "lb_Dout_A": {
+      "dir": "in",
+      "width": "32"
+    },
+    "lb_Clk_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "lb_Rst_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "lb_Addr_B": {
+      "dir": "out",
+      "width": "32"
+    },
+    "lb_EN_B": {
+      "dir": "out",
+      "width": "1"
+    },
+    "lb_WEN_B": {
+      "dir": "out",
+      "width": "4"
+    },
+    "lb_Din_B": {
+      "dir": "out",
+      "width": "32"
+    },
+    "lb_Dout_B": {
+      "dir": "in",
+      "width": "32"
+    },
+    "lb_Clk_B": {
+      "dir": "out",
+      "width": "1"
+    },
+    "lb_Rst_B": {
+      "dir": "out",
+      "width": "1"
+    },
+    "ub_Addr_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "ub_EN_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "ub_WEN_A": {
+      "dir": "out",
+      "width": "4"
+    },
+    "ub_Din_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "ub_Dout_A": {
+      "dir": "in",
+      "width": "32"
+    },
+    "ub_Clk_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "ub_Rst_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "ub_Addr_B": {
+      "dir": "out",
+      "width": "32"
+    },
+    "ub_EN_B": {
+      "dir": "out",
+      "width": "1"
+    },
+    "ub_WEN_B": {
+      "dir": "out",
+      "width": "4"
+    },
+    "ub_Din_B": {
+      "dir": "out",
+      "width": "32"
+    },
+    "ub_Dout_B": {
+      "dir": "in",
+      "width": "32"
+    },
+    "ub_Clk_B": {
+      "dir": "out",
+      "width": "1"
+    },
+    "ub_Rst_B": {
+      "dir": "out",
+      "width": "1"
+    },
+    "chaos_seq_Addr_A": {
+      "dir": "out",
+      "width": "32"
+    },
+    "chaos_seq_EN_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "chaos_seq_WEN_A": {
+      "dir": "out",
+      "width": "8"
+    },
+    "chaos_seq_Din_A": {
+      "dir": "out",
+      "width": "64"
+    },
+    "chaos_seq_Dout_A": {
+      "dir": "in",
+      "width": "64"
+    },
+    "chaos_seq_Clk_A": {
+      "dir": "out",
+      "width": "1"
+    },
+    "chaos_seq_Rst_A": {
+      "dir": "out",
+      "width": "1"
+    }
+  },
+  "ModuleInfo": {
+    "Hierarchy": {
+      "ModuleName": "de_cheb_chaos_fpga",
+      "BindInstances": "fmul_32ns_32ns_32_4_max_dsp_1_U369 fadd_32ns_32ns_32_4_no_dsp_1_U391 fadd_32ns_32ns_32_4_no_dsp_1_U390 fadd_32ns_32ns_32_4_no_dsp_1_U390 fadd_32ns_32ns_32_4_no_dsp_1_U390 fadd_32ns_32ns_32_4_no_dsp_1_U390 global_best_vec_U parent_matrix_U parent_matrix_1_U fmul_32ns_32ns_32_4_max_dsp_1_U369 fmul_32ns_32ns_32_4_max_dsp_1_U368 faddfsub_32ns_32ns_32_5_full_dsp_1_U367 parent_matrix_5_U fmul_32ns_32ns_32_4_max_dsp_1_U369 parent_matrix_7_U local_lb_U local_ub_U rand_indices_U rand_indices_1_U rand_indices_2_U rand_indices_3_U rand_indices_4_U rand_indices_5_U rand_indices_6_U rand_indices_7_U trial_vec_U icmp_ln66_fu_1316_p2 select_ln66_fu_1322_p3 icmp_ln66_1_fu_1330_p2 icmp_ln66_2_fu_1336_p2 sitofp_32ns_32_4_no_dsp_1_U372 faddfsub_32ns_32ns_32_5_full_dsp_1_U367 select_ln66_2_fu_1356_p3 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 icmp_ln66_4_fu_1370_p2 select_ln66_3_fu_1376_p3 or_ln66_1_fu_1384_p2 select_ln66_4_fu_1390_p3 icmp_ln66_5_fu_1398_p2 icmp_ln66_6_fu_1404_p2 select_ln66_5_fu_1410_p3 empty_79_fu_1418_p2 upper_fu_1424_p3 select_ln66_6_fu_1433_p3 select_ln66_7_fu_1441_p3 select_ln66_8_fu_1449_p3 faddfsub_32ns_32ns_32_5_full_dsp_1_U367 select_ln66_10_fu_1465_p3 fmul_32ns_32ns_32_4_max_dsp_1_U369 fmul_32ns_32ns_32_4_max_dsp_1_U369 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 mul_32s_32s_32_1_1_U378 seed_fu_1289_p2 mul_32ns_32ns_64_1_1_U377 fmul_32ns_32ns_32_4_max_dsp_1_U368 add_ln317_fu_1537_p2 sub_ln18_fu_1551_p2 select_ln18_fu_1561_p3 lshr_ln18_fu_1577_p2 shl_ln18_fu_1583_p2 val_29_fu_1609_p3 result_2_fu_1617_p2 result_fu_1623_p3 sparsemux_17_7_3_1_1_U379 last_lo_fu_1305_p2 select_ln68_fu_1724_p3 fsqrt_32ns_32ns_32_10_no_dsp_1_U375 last_hi_fu_1736_p2 fexp_32ns_32ns_32_8_full_dsp_1_U376 or_ln70_fu_1751_p2 pkt_counter_fu_1756_p3 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 uitofp_32ns_32_4_no_dsp_1_U371 sub_i473_fu_1789_p2 sitofp_32ns_32_4_no_dsp_1_U372 fmul_32ns_32ns_32_4_max_dsp_1_U368 fdiv_32ns_32ns_32_10_no_dsp_1_U370 cmp56_i1665_fu_1798_p2 add_ln118_fu_1804_p2 icmp_ln166_fu_1809_p2 select_ln166_fu_1814_p3 icmp_ln118_fu_1836_p2 fptrunc_64ns_32_2_no_dsp_1_U373 fmul_32ns_32ns_32_4_max_dsp_1_U368 mul_12s_12s_12_1_1_U382 icmp_ln156_fu_1946_p2 add_ln156_fu_1951_p2 uitofp_32ns_32_4_no_dsp_1_U371 fmul_32ns_32ns_32_4_max_dsp_1_U368 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 fmul_32ns_32ns_32_4_max_dsp_1_U368 add_ln317_3_fu_2032_p2 sub_ln18_3_fu_2046_p2 select_ln18_5_fu_2056_p3 lshr_ln18_3_fu_2072_p2 shl_ln18_3_fu_2078_p2 val_31_fu_2104_p3 sitofp_32ns_32_4_no_dsp_1_U372 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 fmul_32ns_32ns_32_4_max_dsp_1_U368 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 fmul_32ns_32ns_32_4_max_dsp_1_U369 fmul_32ns_32ns_32_4_max_dsp_1_U368 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 fmul_32ns_32ns_32_4_max_dsp_1_U368 add_ln317_4_fu_2152_p2 sub_ln18_4_fu_2166_p2 select_ln18_7_fu_2176_p3 lshr_ln18_4_fu_2192_p2 shl_ln18_4_fu_2198_p2 val_32_fu_2224_p3 sitofp_32ns_32_4_no_dsp_1_U372 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 fmul_32ns_32ns_32_4_max_dsp_1_U368 add_ln317_5_fu_2290_p2 sub_ln18_5_fu_2304_p2 select_ln18_9_fu_2314_p3 lshr_ln18_5_fu_2330_p2 shl_ln18_5_fu_2336_p2 val_33_fu_2362_p3 result_13_fu_2370_p2 grp_fu_2384_p0 urem_32ns_32ns_32_36_seq_1_U383 mul_7ns_12s_12_1_1_U384 mul_12s_12s_12_1_1_U385 mul_12s_12s_12_1_1_U386 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 fmul_32ns_32ns_32_4_max_dsp_1_U368 fmul_32ns_32ns_32_4_max_dsp_1_U368 fmul_32ns_32ns_32_4_max_dsp_1_U368 faddfsub_32ns_32ns_32_5_full_dsp_1_U367 fmul_32ns_32ns_32_4_max_dsp_1_U368 fmul_32ns_32ns_32_4_max_dsp_1_U369 fmul_32ns_32ns_32_4_max_dsp_1_U369 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 icmp_ln166_2_fu_2448_p2 fmul_32ns_32ns_32_4_max_dsp_1_U368 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 add_ln166_fu_2453_p2 fmul_32ns_32ns_32_4_max_dsp_1_U368 fsqrt_32ns_32ns_32_10_no_dsp_1_U375 fmul_32ns_32ns_32_4_max_dsp_1_U368 fexp_32ns_32ns_32_8_full_dsp_1_U376 fmul_32ns_32ns_32_4_max_dsp_1_U368 fmul_32ns_32ns_32_4_max_dsp_1_U368 fexp_32ns_32ns_32_8_full_dsp_1_U376 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 faddfsub_32ns_32ns_32_5_full_dsp_1_U366 icmp_ln213_fu_2503_p2 icmp_ln213_1_fu_2509_p2 or_ln213_fu_2521_p2 grp_fu_1188_p2 icmp_ln213_3_fu_2515_p2 or_ln213_1_fu_2525_p2 and_ln213_fu_2529_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U374 and_ln213_1_fu_2535_p2 grp_fu_1188_p2 icmp_ln224_1_fu_2550_p2 or_ln224_fu_2574_p2 icmp_ln224_2_fu_2578_p2 icmp_ln224_3_fu_2584_p2 or_ln224_1_fu_2590_p2 and_ln224_fu_2596_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U374 and_ln224_1_fu_2602_p2 icmp_ln232_fu_2635_p2 icmp_ln232_1_fu_2641_p2 or_ln232_fu_2647_p2 icmp_ln232_2_fu_1980_p2 icmp_ln232_3_fu_1986_p2 or_ln232_1_fu_2653_p2 and_ln232_fu_2657_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U374 and_ln232_1_fu_2663_p2 mul_12s_12s_12_1_1_U387 fmul_32ns_32ns_32_4_max_dsp_1_U368 add_ln317_2_fu_2770_p2 sub_ln18_2_fu_2784_p2 select_ln18_4_fu_2794_p3 lshr_ln18_2_fu_2810_p2 shl_ln18_2_fu_2816_p2 val_35_fu_2842_p3 result_16_fu_2850_p2 result_18_fu_2856_p3 sparsemux_15_32_3_1_1_U388 ctr_2_fu_2893_p2 icmp_ln49_1_fu_2899_p2 last_lo_2_fu_2904_p2 add_ln67_1_fu_2911_p2 ctr_3_fu_2917_p3 icmp_ln68_2_fu_2925_p2 last_hi_2_fu_2930_p2 pkt_counter_4_fu_2936_p3 add_ln118_1_fu_2718_p2 sparsemux_17_7_4_1_1_U380 fmul_32ns_32ns_32_4_max_dsp_1_U368 add_ln317_1_fu_3063_p2 sub_ln18_1_fu_3077_p2 select_ln18_2_fu_3087_p3 lshr_ln18_1_fu_3103_p2 shl_ln18_1_fu_3109_p2 val_30_fu_3135_p3 result_5_fu_3143_p2 result_17_fu_3149_p3 sparsemux_17_7_5_1_1_U381 ctr_fu_2966_p2 icmp_ln49_fu_2972_p2 last_lo_1_fu_2977_p2 add_ln67_fu_2983_p2 ctr_1_fu_2989_p3 icmp_ln68_1_fu_2997_p2 last_hi_1_fu_3002_p2 pkt_counter_5_fu_3008_p3 urem_32ns_32ns_32_36_seq_1_U389 icmp_ln285_fu_3204_p2 sub_ln285_fu_3210_p2 padding_needed_fu_3215_p3 func_list_U CTRL_BUS_s_axi_U",
+      "Instances": [
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_set_bounds_loop",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_set_bounds_loop_fu_812",
+          "BindInstances": "icmp_ln126_fu_94_p2 add_ln126_fu_100_p2"
+        },
+        {
+          "ModuleName": "initialize_population",
+          "InstanceName": "grp_initialize_population_fu_821",
+          "BindInstances": "xor_ln92_fu_930_p2 xor_ln93_fu_950_p2 xor_ln94_fu_962_p2 xor_ln231_fu_997_p2 xor_ln231_1_fu_1003_p2 new_bit_fu_1009_p2 fmul_32ns_32ns_32_4_max_dsp_1_U189 empty_76_fu_1044_p2 smax_fu_1050_p3 smax1_fu_1058_p3 mul_31ns_31ns_62_1_1_U186 sub_i_fu_1075_p2 sitofp_32ns_32_4_no_dsp_1_U182 fmul_32ns_32ns_32_4_max_dsp_1_U179 cmp56_i161_fu_1084_p2 fmul_32ns_32ns_32_4_max_dsp_1_U189 fmul_32ns_32ns_32_4_max_dsp_1_U189 select_ln166_fu_1100_p3 icmp_ln314_fu_1127_p2 add_ln314_1_fu_1132_p2 sub_ln317_fu_1182_p2 sparsemux_17_3_32_1_1_U187 fmul_32ns_32ns_32_4_max_dsp_1_U179 sparsemux_17_3_32_1_1_U188 fmul_32ns_32ns_32_4_max_dsp_1_U179 fmul_32ns_32ns_32_4_max_dsp_1_U179 fmul_32ns_32ns_32_4_max_dsp_1_U179 icmp_ln166_1_fu_1374_p2 fmul_32ns_32ns_32_4_max_dsp_1_U179 add_ln166_fu_1379_p2 fmul_32ns_32ns_32_4_max_dsp_1_U179 fmul_32ns_32ns_32_4_max_dsp_1_U179 fmul_32ns_32ns_32_4_max_dsp_1_U179 fmul_32ns_32ns_32_4_max_dsp_1_U179 icmp_ln318_fu_1424_p2 icmp_ln318_1_fu_1430_p2 or_ln318_fu_1457_p2 icmp_ln318_2_fu_1461_p2 icmp_ln318_3_fu_1467_p2 or_ln318_1_fu_1473_p2 and_ln318_fu_1479_p2 and_ln318_1_fu_1485_p2 val_10_fu_1491_p3 val_11_fu_1499_p3 best_index_5_fu_1506_p3 sub_ln331_fu_1266_p2",
+          "Instances": [
+            {
+              "ModuleName": "initialize_population_Pipeline_init_pop_loop_VITIS_LOOP_298_1",
+              "InstanceName": "grp_initialize_population_Pipeline_init_pop_loop_VITIS_LOOP_298_1_fu_562",
+              "BindInstances": "icmp_ln298_fu_378_p2 icmp_ln295_fu_303_p2 add_ln295_1_fu_308_p2 add_ln295_fu_411_p2 select_ln295_fu_383_p3 select_ln295_1_fu_417_p3 xor_ln92_fu_323_p2 xor_ln93_fu_343_p2 xor_ln94_1_fu_355_p2 add_ln298_fu_397_p2"
+            },
+            {
+              "ModuleName": "initialize_population_Pipeline_func_rastr",
+              "InstanceName": "grp_initialize_population_Pipeline_func_rastr_fu_589",
+              "BindInstances": "icmp_ln259_fu_285_p2 add_ln259_fu_291_p2 add_ln262_fu_301_p2 sparsemux_17_3_32_1_1_U54",
+              "Instances": [{
+                  "ModuleName": "sin_or_cos_float_s",
+                  "InstanceName": "grp_sin_or_cos_float_s_fu_239",
+                  "BindInstances": "closepath_fu_318_p2 Ex_fu_411_p2 select_ln453_fu_416_p3 add_ln376_fu_324_p2 addr_fu_330_p3 shl_ln379_fu_360_p2 mul_80s_24ns_80_1_0_U26 k_fu_423_p3 Mx_bits_1_fu_433_p2 Mx_bits_3_fu_438_p3 ctlz_30_30_1_0_U27 shl_ln504_fu_473_p2 Ex_1_fu_493_p2 sub_ln506_fu_771_p2 select_ln506_fu_776_p3 lshr_ln506_fu_789_p2 shl_ln506_fu_795_p2 select_ln506_1_fu_801_p3 sparsemux_17_3_1_1_0_U28 xor_ln242_fu_547_p2 cos_basis_fu_553_p3 Mx_1_fu_812_p3 Ex_2_fu_818_p3 mul_15ns_15ns_30_1_0_U31 sin_basis_fu_560_p3 mul_23s_22ns_45_1_0_U24 mul_15ns_15s_30_1_0_U32 mul_30s_29ns_58_1_0_U25 ctlz_32_32_1_0_U33 ctlz_32_32_1_0_U34 shl_ln291_fu_1036_p2 icmp_ln292_fu_1046_p2 shift_1_fu_1052_p2 shl_ln291_1_fu_1062_p2 shift_2_fu_1068_p3 icmp_ln306_fu_1100_p2 or_ln306_fu_1105_p2 empty_72_fu_1135_p3 sparsemux_33_4_1_1_0_U29 sparsemux_33_4_1_1_0_U30 results_sign_fu_718_p3 icmp_ln271_fu_726_p2 icmp_ln271_1_fu_406_p2 and_ln271_fu_731_p2 xor_ln278_fu_736_p2 results_sign_2_fu_741_p2 select_ln259_fu_1143_p3 icmp_ln282_fu_746_p2 xor_ln282_fu_751_p2 results_sign_4_fu_757_p2 select_ln282_fu_1150_p3 or_ln282_fu_1157_p2 results_exp_fu_1162_p3 select_ln282_2_fu_1170_p3 results_sig_fu_1177_p3 results_sign_3_fu_763_p3 results_exp_1_fu_1185_p3 results_sig_1_fu_1192_p3 ref_4oPi_table_100_U second_order_float_sin_cos_K0_U second_order_float_sin_cos_K1_U second_order_float_sin_cos_K2_U"
+                }]
+            },
+            {
+              "ModuleName": "initialize_population_Pipeline_func_rosen",
+              "InstanceName": "grp_initialize_population_Pipeline_func_rosen_fu_622",
+              "BindInstances": "icmp_ln225_fu_346_p2 add_ln228_fu_352_p2 add_ln228_1_fu_362_p2 add_ln228_2_fu_384_p2 sparsemux_17_3_32_1_1_U74 sparsemux_17_3_32_1_1_U73"
+            },
+            {
+              "ModuleName": "initialize_population_Pipeline_func_sch222",
+              "InstanceName": "grp_initialize_population_Pipeline_func_sch222_fu_646",
+              "BindInstances": "icmp_ln207_fu_254_p2 add_ln207_fu_260_p2 add_ln210_fu_270_p2 sparsemux_17_3_32_1_1_U89"
+            },
+            {
+              "ModuleName": "initialize_population_Pipeline_func_sch221",
+              "InstanceName": "grp_initialize_population_Pipeline_func_sch221_fu_671",
+              "BindInstances": "icmp_ln187_fu_254_p2 add_ln187_fu_260_p2 add_ln190_fu_270_p2 sparsemux_17_3_32_1_1_U105"
+            },
+            {
+              "ModuleName": "initialize_population_Pipeline_func_ackley",
+              "InstanceName": "grp_initialize_population_Pipeline_func_ackley_fu_696",
+              "BindInstances": "icmp_ln284_fu_283_p2 add_ln284_fu_289_p2 add_ln287_fu_299_p2 sparsemux_17_3_32_1_1_U135",
+              "Instances": [{
+                  "ModuleName": "sin_or_cos_float_s",
+                  "InstanceName": "grp_sin_or_cos_float_s_fu_236",
+                  "BindInstances": "closepath_fu_318_p2 Ex_fu_411_p2 select_ln453_fu_416_p3 add_ln376_fu_324_p2 addr_fu_330_p3 shl_ln379_fu_360_p2 mul_80s_24ns_80_1_0_U26 k_fu_423_p3 Mx_bits_1_fu_433_p2 Mx_bits_3_fu_438_p3 ctlz_30_30_1_0_U27 shl_ln504_fu_473_p2 Ex_1_fu_493_p2 sub_ln506_fu_771_p2 select_ln506_fu_776_p3 lshr_ln506_fu_789_p2 shl_ln506_fu_795_p2 select_ln506_1_fu_801_p3 sparsemux_17_3_1_1_0_U28 xor_ln242_fu_547_p2 cos_basis_fu_553_p3 Mx_1_fu_812_p3 Ex_2_fu_818_p3 mul_15ns_15ns_30_1_0_U31 sin_basis_fu_560_p3 mul_23s_22ns_45_1_0_U24 mul_15ns_15s_30_1_0_U32 mul_30s_29ns_58_1_0_U25 ctlz_32_32_1_0_U33 ctlz_32_32_1_0_U34 shl_ln291_fu_1036_p2 icmp_ln292_fu_1046_p2 shift_1_fu_1052_p2 shl_ln291_1_fu_1062_p2 shift_2_fu_1068_p3 icmp_ln306_fu_1100_p2 or_ln306_fu_1105_p2 empty_72_fu_1135_p3 sparsemux_33_4_1_1_0_U29 sparsemux_33_4_1_1_0_U30 results_sign_fu_718_p3 icmp_ln271_fu_726_p2 icmp_ln271_1_fu_406_p2 and_ln271_fu_731_p2 xor_ln278_fu_736_p2 results_sign_2_fu_741_p2 select_ln259_fu_1143_p3 icmp_ln282_fu_746_p2 xor_ln282_fu_751_p2 results_sign_4_fu_757_p2 select_ln282_fu_1150_p3 or_ln282_fu_1157_p2 results_exp_fu_1162_p3 select_ln282_2_fu_1170_p3 results_sig_fu_1177_p3 results_sign_3_fu_763_p3 results_exp_1_fu_1185_p3 results_sig_1_fu_1192_p3 ref_4oPi_table_100_U second_order_float_sin_cos_K0_U second_order_float_sin_cos_K1_U second_order_float_sin_cos_K2_U"
+                }]
+            },
+            {
+              "ModuleName": "initialize_population_Pipeline_func_sphere",
+              "InstanceName": "grp_initialize_population_Pipeline_func_sphere_fu_729",
+              "BindInstances": "icmp_ln152_fu_240_p2 add_ln152_fu_246_p2 add_ln155_fu_256_p2 sparsemux_17_3_32_1_1_U151"
+            },
+            {
+              "ModuleName": "initialize_population_Pipeline_VITIS_LOOP_328_2",
+              "InstanceName": "grp_initialize_population_Pipeline_VITIS_LOOP_328_2_fu_753",
+              "BindInstances": "icmp_ln328_fu_219_p2 add_ln328_fu_225_p2 add_ln331_fu_235_p2 sparsemux_17_3_32_1_1_U164"
+            },
+            {
+              "ModuleName": "initialize_population_Pipeline_func_sch12_inner",
+              "InstanceName": "grp_initialize_population_Pipeline_func_sch12_inner_fu_778",
+              "BindInstances": "add_ln173_fu_240_p2 icmp_ln170_fu_257_p2 add_ln170_fu_262_p2 sparsemux_17_3_32_1_1_U120"
+            }
+          ]
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_init_writeback_VITIS_LOOP_94_1",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_init_writeback_VITIS_LOOP_94_1_fu_852",
+          "BindInstances": "icmp_ln93_fu_251_p2 add_ln93_1_fu_256_p2 add_ln93_fu_268_p2 icmp_ln94_fu_274_p2 select_ln93_fu_279_p3 select_ln93_1_fu_287_p3 mac_muladd_12s_12s_12ns_12_4_1_U214 sparsemux_17_3_32_1_1_U213 mac_muladd_12s_12s_12ns_12_4_1_U214 add_ln94_fu_353_p2"
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_259_8",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_259_8_fu_869",
+          "BindInstances": "icmp_ln259_fu_149_p2 add_ln259_fu_154_p2 ctr_fu_168_p2 icmp_ln373_fu_174_p2 is_last_fu_179_p2 pkt_counter_2_fu_185_p3"
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_131_2",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_131_2_fu_887",
+          "BindInstances": "icmp_ln131_fu_186_p2 add_ln131_fu_192_p2"
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_141_3",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_141_3_fu_900",
+          "BindInstances": "icmp_ln141_fu_116_p2 add_ln141_fu_122_p2 icmp_ln145_fu_176_p2 icmp_ln145_1_fu_182_p2 or_ln145_fu_208_p2 icmp_ln145_2_fu_212_p2 icmp_ln145_3_fu_218_p2 or_ln145_1_fu_224_p2 and_ln145_fu_230_p2 and_ln145_1_fu_236_p2 idx_a_4_fu_242_p3 min_diff_2_fu_249_p3"
+        },
+        {
+          "ModuleName": "Rand_Seq_Integer",
+          "InstanceName": "grp_Rand_Seq_Integer_fu_909",
+          "BindInstances": "i_fu_102_p2 icmp_ln245_fu_120_p2",
+          "Instances": [{
+              "ModuleName": "Rand_Seq_Integer_Pipeline_VITIS_LOOP_245_1",
+              "InstanceName": "grp_Rand_Seq_Integer_Pipeline_VITIS_LOOP_245_1_fu_78",
+              "BindInstances": "icmp_ln245_fu_355_p2 xor_ln231_fu_392_p2 xor_ln231_3_fu_398_p2 new_bit_fu_404_p2 i_14_fu_428_p2 urem_32ns_32ns_32_36_1_U236 sparsemux_17_3_32_1_1_U237 sparsemux_17_3_32_1_1_U238 add_ln249_fu_505_p2"
+            }]
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_164_4",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_164_4_fu_924",
+          "BindInstances": "sparsemux_17_3_32_1_1_U267 icmp_ln169_fu_327_p2 icmp_ln167_fu_333_p2 icmp_ln167_1_fu_338_p2 or_ln167_fu_343_p2 idx_3_fu_349_p3 or_ln169_fu_357_p2 b_2_fu_363_p3 idx_4_fu_376_p3 add_ln164_fu_270_p2 icmp_ln164_fu_276_p2 or_cond1712_fu_389_p2"
+        },
+        {
+          "ModuleName": "sin_or_cos_float_s",
+          "InstanceName": "grp_sin_or_cos_float_s_fu_942",
+          "BindInstances": "closepath_fu_318_p2 Ex_fu_411_p2 select_ln453_fu_416_p3 add_ln376_fu_324_p2 addr_fu_330_p3 shl_ln379_fu_360_p2 mul_80s_24ns_80_1_0_U26 k_fu_423_p3 Mx_bits_1_fu_433_p2 Mx_bits_3_fu_438_p3 ctlz_30_30_1_0_U27 shl_ln504_fu_473_p2 Ex_1_fu_493_p2 sub_ln506_fu_771_p2 select_ln506_fu_776_p3 lshr_ln506_fu_789_p2 shl_ln506_fu_795_p2 select_ln506_1_fu_801_p3 sparsemux_17_3_1_1_0_U28 xor_ln242_fu_547_p2 cos_basis_fu_553_p3 Mx_1_fu_812_p3 Ex_2_fu_818_p3 mul_15ns_15ns_30_1_0_U31 sin_basis_fu_560_p3 mul_23s_22ns_45_1_0_U24 mul_15ns_15s_30_1_0_U32 mul_30s_29ns_58_1_0_U25 ctlz_32_32_1_0_U33 ctlz_32_32_1_0_U34 shl_ln291_fu_1036_p2 icmp_ln292_fu_1046_p2 shift_1_fu_1052_p2 shl_ln291_1_fu_1062_p2 shift_2_fu_1068_p3 icmp_ln306_fu_1100_p2 or_ln306_fu_1105_p2 empty_72_fu_1135_p3 sparsemux_33_4_1_1_0_U29 sparsemux_33_4_1_1_0_U30 results_sign_fu_718_p3 icmp_ln271_fu_726_p2 icmp_ln271_1_fu_406_p2 and_ln271_fu_731_p2 xor_ln278_fu_736_p2 results_sign_2_fu_741_p2 select_ln259_fu_1143_p3 icmp_ln282_fu_746_p2 xor_ln282_fu_751_p2 results_sign_4_fu_757_p2 select_ln282_fu_1150_p3 or_ln282_fu_1157_p2 results_exp_fu_1162_p3 select_ln282_2_fu_1170_p3 results_sig_fu_1177_p3 results_sign_3_fu_763_p3 results_exp_1_fu_1185_p3 results_sig_1_fu_1192_p3 ref_4oPi_table_100_U second_order_float_sin_cos_K0_U second_order_float_sin_cos_K1_U second_order_float_sin_cos_K2_U"
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_181_5",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_181_5_fu_957",
+          "BindInstances": "icmp_ln181_fu_363_p2 add_ln181_fu_369_p2 idx_i_fu_426_p2 idxa_fu_430_p2 idxb_fu_379_p2 idxc_fu_385_p2 icmp_ln192_fu_482_p2 icmp_ln192_1_fu_488_p2 or_ln192_fu_494_p2 icmp_ln192_2_fu_500_p2 icmp_ln192_3_fu_506_p2 or_ln192_1_fu_512_p2 and_ln192_fu_518_p2 and_ln192_1_fu_524_p2 y_2_fu_529_p3 icmp_ln193_fu_570_p2 icmp_ln193_1_fu_576_p2 or_ln193_fu_582_p2 icmp_ln193_2_fu_588_p2 icmp_ln193_3_fu_594_p2 or_ln193_1_fu_600_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U288 and_ln193_fu_606_p2 and_ln193_1_fu_612_p2 y_4_fu_618_p3 uitofp_32ns_32_4_no_dsp_1_U285 add_ln317_fu_672_p2 sub_ln18_fu_686_p2 select_ln18_fu_696_p3 lshr_ln18_fu_712_p2 shl_ln18_fu_728_p2 val_fu_742_p3 icmp_ln198_1_fu_773_p2 icmp_ln198_2_fu_779_p2 or_ln198_1_fu_794_p2 icmp_ln198_3_fu_798_p2 icmp_ln198_4_fu_804_p2 or_ln198_2_fu_809_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U289 and_ln198_fu_815_p2 and_ln198_1_fu_821_p2 icmp_ln198_fu_406_p2 or_ln198_fu_827_p2 icmp_ln200_fu_854_p2 icmp_ln200_1_fu_860_p2 or_ln200_fu_866_p2 and_ln200_fu_872_p2 and_ln200_1_fu_877_p2 z_2_fu_883_p3 icmp_ln201_fu_907_p2 icmp_ln201_1_fu_913_p2 or_ln201_fu_919_p2 and_ln201_fu_925_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U288 and_ln201_1_fu_930_p2 z_4_fu_936_p3",
+          "Instances": [{
+              "ModuleName": "sin_or_cos_float_s",
+              "InstanceName": "grp_sin_or_cos_float_s_fu_294",
+              "BindInstances": "closepath_fu_318_p2 Ex_fu_411_p2 select_ln453_fu_416_p3 add_ln376_fu_324_p2 addr_fu_330_p3 shl_ln379_fu_360_p2 mul_80s_24ns_80_1_0_U26 k_fu_423_p3 Mx_bits_1_fu_433_p2 Mx_bits_3_fu_438_p3 ctlz_30_30_1_0_U27 shl_ln504_fu_473_p2 Ex_1_fu_493_p2 sub_ln506_fu_771_p2 select_ln506_fu_776_p3 lshr_ln506_fu_789_p2 shl_ln506_fu_795_p2 select_ln506_1_fu_801_p3 sparsemux_17_3_1_1_0_U28 xor_ln242_fu_547_p2 cos_basis_fu_553_p3 Mx_1_fu_812_p3 Ex_2_fu_818_p3 mul_15ns_15ns_30_1_0_U31 sin_basis_fu_560_p3 mul_23s_22ns_45_1_0_U24 mul_15ns_15s_30_1_0_U32 mul_30s_29ns_58_1_0_U25 ctlz_32_32_1_0_U33 ctlz_32_32_1_0_U34 shl_ln291_fu_1036_p2 icmp_ln292_fu_1046_p2 shift_1_fu_1052_p2 shl_ln291_1_fu_1062_p2 shift_2_fu_1068_p3 icmp_ln306_fu_1100_p2 or_ln306_fu_1105_p2 empty_72_fu_1135_p3 sparsemux_33_4_1_1_0_U29 sparsemux_33_4_1_1_0_U30 results_sign_fu_718_p3 icmp_ln271_fu_726_p2 icmp_ln271_1_fu_406_p2 and_ln271_fu_731_p2 xor_ln278_fu_736_p2 results_sign_2_fu_741_p2 select_ln259_fu_1143_p3 icmp_ln282_fu_746_p2 xor_ln282_fu_751_p2 results_sign_4_fu_757_p2 select_ln282_fu_1150_p3 or_ln282_fu_1157_p2 results_exp_fu_1162_p3 select_ln282_2_fu_1170_p3 results_sig_fu_1177_p3 results_sign_3_fu_763_p3 results_exp_1_fu_1185_p3 results_sig_1_fu_1192_p3 ref_4oPi_table_100_U second_order_float_sin_cos_K0_U second_order_float_sin_cos_K1_U second_order_float_sin_cos_K2_U"
+            }]
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_func_rastr",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_func_rastr_fu_988",
+          "BindInstances": "icmp_ln259_fu_141_p2 add_ln259_fu_147_p2",
+          "Instances": [{
+              "ModuleName": "sin_or_cos_float_s",
+              "InstanceName": "grp_sin_or_cos_float_s_fu_94",
+              "BindInstances": "closepath_fu_318_p2 Ex_fu_411_p2 select_ln453_fu_416_p3 add_ln376_fu_324_p2 addr_fu_330_p3 shl_ln379_fu_360_p2 mul_80s_24ns_80_1_0_U26 k_fu_423_p3 Mx_bits_1_fu_433_p2 Mx_bits_3_fu_438_p3 ctlz_30_30_1_0_U27 shl_ln504_fu_473_p2 Ex_1_fu_493_p2 sub_ln506_fu_771_p2 select_ln506_fu_776_p3 lshr_ln506_fu_789_p2 shl_ln506_fu_795_p2 select_ln506_1_fu_801_p3 sparsemux_17_3_1_1_0_U28 xor_ln242_fu_547_p2 cos_basis_fu_553_p3 Mx_1_fu_812_p3 Ex_2_fu_818_p3 mul_15ns_15ns_30_1_0_U31 sin_basis_fu_560_p3 mul_23s_22ns_45_1_0_U24 mul_15ns_15s_30_1_0_U32 mul_30s_29ns_58_1_0_U25 ctlz_32_32_1_0_U33 ctlz_32_32_1_0_U34 shl_ln291_fu_1036_p2 icmp_ln292_fu_1046_p2 shift_1_fu_1052_p2 shl_ln291_1_fu_1062_p2 shift_2_fu_1068_p3 icmp_ln306_fu_1100_p2 or_ln306_fu_1105_p2 empty_72_fu_1135_p3 sparsemux_33_4_1_1_0_U29 sparsemux_33_4_1_1_0_U30 results_sign_fu_718_p3 icmp_ln271_fu_726_p2 icmp_ln271_1_fu_406_p2 and_ln271_fu_731_p2 xor_ln278_fu_736_p2 results_sign_2_fu_741_p2 select_ln259_fu_1143_p3 icmp_ln282_fu_746_p2 xor_ln282_fu_751_p2 results_sign_4_fu_757_p2 select_ln282_fu_1150_p3 or_ln282_fu_1157_p2 results_exp_fu_1162_p3 select_ln282_2_fu_1170_p3 results_sig_fu_1177_p3 results_sign_3_fu_763_p3 results_exp_1_fu_1185_p3 results_sig_1_fu_1192_p3 ref_4oPi_table_100_U second_order_float_sin_cos_K0_U second_order_float_sin_cos_K1_U second_order_float_sin_cos_K2_U"
+            }]
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_func_rosen",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_func_rosen_fu_1004",
+          "BindInstances": "icmp_ln225_fu_124_p2 add_ln228_fu_130_p2"
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_func_sch222",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_func_sch222_fu_1011",
+          "BindInstances": "icmp_ln207_fu_113_p2 add_ln207_fu_119_p2"
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_func_sch221",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_func_sch221_fu_1019",
+          "BindInstances": "icmp_ln187_fu_113_p2 add_ln187_fu_119_p2"
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_func_sch12_inner",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_func_sch12_inner_fu_1027",
+          "BindInstances": "icmp_ln170_fu_92_p2 add_ln170_fu_98_p2"
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_func_ackley",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_func_ackley_fu_1035",
+          "BindInstances": "icmp_ln284_fu_143_p2 add_ln284_fu_149_p2",
+          "Instances": [{
+              "ModuleName": "sin_or_cos_float_s",
+              "InstanceName": "grp_sin_or_cos_float_s_fu_95",
+              "BindInstances": "closepath_fu_318_p2 Ex_fu_411_p2 select_ln453_fu_416_p3 add_ln376_fu_324_p2 addr_fu_330_p3 shl_ln379_fu_360_p2 mul_80s_24ns_80_1_0_U26 k_fu_423_p3 Mx_bits_1_fu_433_p2 Mx_bits_3_fu_438_p3 ctlz_30_30_1_0_U27 shl_ln504_fu_473_p2 Ex_1_fu_493_p2 sub_ln506_fu_771_p2 select_ln506_fu_776_p3 lshr_ln506_fu_789_p2 shl_ln506_fu_795_p2 select_ln506_1_fu_801_p3 sparsemux_17_3_1_1_0_U28 xor_ln242_fu_547_p2 cos_basis_fu_553_p3 Mx_1_fu_812_p3 Ex_2_fu_818_p3 mul_15ns_15ns_30_1_0_U31 sin_basis_fu_560_p3 mul_23s_22ns_45_1_0_U24 mul_15ns_15s_30_1_0_U32 mul_30s_29ns_58_1_0_U25 ctlz_32_32_1_0_U33 ctlz_32_32_1_0_U34 shl_ln291_fu_1036_p2 icmp_ln292_fu_1046_p2 shift_1_fu_1052_p2 shl_ln291_1_fu_1062_p2 shift_2_fu_1068_p3 icmp_ln306_fu_1100_p2 or_ln306_fu_1105_p2 empty_72_fu_1135_p3 sparsemux_33_4_1_1_0_U29 sparsemux_33_4_1_1_0_U30 results_sign_fu_718_p3 icmp_ln271_fu_726_p2 icmp_ln271_1_fu_406_p2 and_ln271_fu_731_p2 xor_ln278_fu_736_p2 results_sign_2_fu_741_p2 select_ln259_fu_1143_p3 icmp_ln282_fu_746_p2 xor_ln282_fu_751_p2 results_sign_4_fu_757_p2 select_ln282_fu_1150_p3 or_ln282_fu_1157_p2 results_exp_fu_1162_p3 select_ln282_2_fu_1170_p3 results_sig_fu_1177_p3 results_sign_3_fu_763_p3 results_exp_1_fu_1185_p3 results_sig_1_fu_1192_p3 ref_4oPi_table_100_U second_order_float_sin_cos_K0_U second_order_float_sin_cos_K1_U second_order_float_sin_cos_K2_U"
+            }]
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_func_sphere",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_func_sphere_fu_1051",
+          "BindInstances": "icmp_ln152_fu_97_p2 add_ln152_fu_103_p2"
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_216_6",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_216_6_fu_1058",
+          "BindInstances": "icmp_ln216_fu_95_p2 add_ln216_fu_101_p2 add_ln219_fu_111_p2"
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_235_7",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_235_7_fu_1068",
+          "BindInstances": "icmp_ln235_fu_90_p2 add_ln235_fu_96_p2 add_ln239_fu_106_p2"
+        },
+        {
+          "ModuleName": "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_287_9",
+          "InstanceName": "grp_de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_287_9_fu_1077",
+          "BindInstances": "icmp_ln287_fu_108_p2 i_12_fu_113_p2 ctr_fu_122_p2 icmp_ln373_fu_128_p2 is_last_fu_133_p2 pkt_counter_1_fu_139_p3"
+        }
+      ]
+    },
+    "Info": {
+      "de_cheb_chaos_fpga_Pipeline_set_bounds_loop": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "initialize_population_Pipeline_init_pop_loop_VITIS_LOOP_298_1": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "sin_or_cos_float_s": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "initialize_population_Pipeline_func_rastr": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "initialize_population_Pipeline_func_rosen": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "initialize_population_Pipeline_func_sch222": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "initialize_population_Pipeline_func_sch221": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "initialize_population_Pipeline_func_sch12_inner": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "initialize_population_Pipeline_func_ackley": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "initialize_population_Pipeline_func_sphere": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "initialize_population_Pipeline_VITIS_LOOP_328_2": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "initialize_population": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "0",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_init_writeback_VITIS_LOOP_94_1": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_131_2": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "Rand_Seq_Integer_Pipeline_VITIS_LOOP_245_1": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "Rand_Seq_Integer": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "0",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_141_3": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_164_4": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_181_5": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_rastr": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_rosen": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_sch222": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_sch221": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_sch12_inner": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_ackley": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_sphere": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_216_6": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_235_7": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_259_8": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_287_9": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "1",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      },
+      "de_cheb_chaos_fpga": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "0",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      }
+    },
+    "Metrics": {
+      "de_cheb_chaos_fpga_Pipeline_set_bounds_loop": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "2.482"
+        },
+        "Loops": [{
+            "Name": "set_bounds_loop",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "1",
+            "PipelineDepth": "1"
+          }],
+        "Area": {
+          "FF": "7",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "78",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "initialize_population_Pipeline_init_pop_loop_VITIS_LOOP_298_1": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.808"
+        },
+        "Loops": [{
+            "Name": "init_pop_loop_VITIS_LOOP_298_1",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "1",
+            "PipelineDepth": "19"
+          }],
+        "Area": {
+          "FF": "655",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "587",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "sin_or_cos_float_s": {
+        "Latency": {
+          "LatencyBest": "7",
+          "LatencyAvg": "7",
+          "LatencyWorst": "7",
+          "PipelineII": "1",
+          "PipelineDepth": "8",
+          "PipelineType": "yes"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.585"
+        },
+        "Area": {
+          "DSP": "13",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "1",
+          "FF": "1183",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "2549",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "2",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "initialize_population_Pipeline_func_rastr": {
+        "Latency": {
+          "LatencyBest": "29",
+          "LatencyAvg": "",
+          "LatencyWorst": "119",
+          "PipelineIIMin": "6",
+          "PipelineIIMax": "96",
+          "PipelineII": "6 ~ 96",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.860"
+        },
+        "Loops": [{
+            "Name": "func_rastr",
+            "TripCount": "",
+            "LatencyMin": "27",
+            "LatencyMax": "117",
+            "Latency": "27 ~ 117",
+            "PipelineII": "3",
+            "PipelineDepth": "28"
+          }],
+        "Area": {
+          "FF": "380",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "379",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "initialize_population_Pipeline_func_rosen": {
+        "Latency": {
+          "LatencyBest": "29",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineIIMin": "6",
+          "PipelineIIMax": "0",
+          "PipelineII": "6 ~ 0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.860"
+        },
+        "Loops": [{
+            "Name": "func_rosen",
+            "TripCount": "",
+            "LatencyMin": "27",
+            "LatencyMax": "?",
+            "Latency": "27 ~ ?",
+            "PipelineII": "3",
+            "PipelineDepth": "28"
+          }],
+        "Area": {
+          "FF": "511",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "534",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "initialize_population_Pipeline_func_sch222": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.713"
+        },
+        "Loops": [{
+            "Name": "func_sch222",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "3",
+            "PipelineDepth": "6"
+          }],
+        "Area": {
+          "FF": "107",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "213",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "initialize_population_Pipeline_func_sch221": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.713"
+        },
+        "Loops": [{
+            "Name": "func_sch221",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "3",
+            "PipelineDepth": "6"
+          }],
+        "Area": {
+          "FF": "107",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "213",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "initialize_population_Pipeline_func_sch12_inner": {
+        "Latency": {
+          "LatencyBest": "7",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineIIMin": "6",
+          "PipelineIIMax": "?",
+          "PipelineII": "6 ~ ?",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.713"
+        },
+        "Loops": [{
+            "Name": "func_sch12_inner",
+            "TripCount": "",
+            "LatencyMin": "5",
+            "LatencyMax": "?",
+            "Latency": "5 ~ ?",
+            "PipelineII": "3",
+            "PipelineDepth": "6"
+          }],
+        "Area": {
+          "FF": "136",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "294",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "initialize_population_Pipeline_func_ackley": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.860"
+        },
+        "Loops": [{
+            "Name": "func_ackley",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "3",
+            "PipelineDepth": "17"
+          }],
+        "Area": {
+          "FF": "244",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "346",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "initialize_population_Pipeline_func_sphere": {
+        "Latency": {
+          "LatencyBest": "10",
+          "LatencyAvg": "",
+          "LatencyWorst": "100",
+          "PipelineIIMin": "6",
+          "PipelineIIMax": "96",
+          "PipelineII": "6 ~ 96",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.860"
+        },
+        "Loops": [{
+            "Name": "func_sphere",
+            "TripCount": "",
+            "LatencyMin": "8",
+            "LatencyMax": "98",
+            "Latency": "8 ~ 98",
+            "PipelineII": "3",
+            "PipelineDepth": "9"
+          }],
+        "Area": {
+          "FF": "79",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "194",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "initialize_population_Pipeline_VITIS_LOOP_328_2": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "2.979"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_328_2",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "1",
+            "PipelineDepth": "2"
+          }],
+        "Area": {
+          "FF": "13",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "148",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "initialize_population": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "",
+          "PipelineDepth": "",
+          "PipelineType": "no"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "7.153"
+        },
+        "Loops": [{
+            "Name": "eval_loop",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "",
+            "PipelineDepth": "",
+            "Loops": [{
+                "Name": "func_sch12",
+                "TripCount": "",
+                "Latency": "",
+                "PipelineII": "",
+                "PipelineDepthMin": "18",
+                "PipelineDepthMax": "?",
+                "PipelineDepth": "18 ~ ?"
+              }]
+          }],
+        "Area": {
+          "DSP": "10",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "~0",
+          "FF": "3726",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "1",
+          "LUT": "7556",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "6",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_init_writeback_VITIS_LOOP_94_1": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "3.541"
+        },
+        "Loops": [{
+            "Name": "init_writeback_VITIS_LOOP_94_1",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "1",
+            "PipelineDepth": "4"
+          }],
+        "Area": {
+          "DSP": "1",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "~0",
+          "FF": "245",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "499",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_131_2": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "2.482"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_131_2",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "1",
+            "PipelineDepth": "1"
+          }],
+        "Area": {
+          "FF": "34",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "105",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "Rand_Seq_Integer_Pipeline_VITIS_LOOP_245_1": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "2.897"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_245_1",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "3",
+            "PipelineDepth": "38"
+          }],
+        "Area": {
+          "FF": "2607",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "1",
+          "LUT": "2418",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "2",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "Rand_Seq_Integer": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "",
+          "PipelineDepth": "",
+          "PipelineType": "no"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "2.897"
+        },
+        "Area": {
+          "FF": "2645",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "1",
+          "LUT": "2670",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "2",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_141_3": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.018"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_141_3",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "1",
+            "PipelineDepth": "9"
+          }],
+        "Area": {
+          "FF": "403",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "369",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_164_4": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "4.506"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_164_4",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "1",
+            "PipelineDepth": "2"
+          }],
+        "Area": {
+          "FF": "142",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "401",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_181_5": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "7.164"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_181_5",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "2",
+            "PipelineDepth": "61"
+          }],
+        "Area": {
+          "FF": "2698",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "1",
+          "LUT": "2278",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "1",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_rastr": {
+        "Latency": {
+          "LatencyBest": "29",
+          "LatencyAvg": "",
+          "LatencyWorst": "119",
+          "PipelineIIMin": "6",
+          "PipelineIIMax": "96",
+          "PipelineII": "6 ~ 96",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.713"
+        },
+        "Loops": [{
+            "Name": "func_rastr",
+            "TripCount": "",
+            "LatencyMin": "27",
+            "LatencyMax": "117",
+            "Latency": "27 ~ 117",
+            "PipelineII": "3",
+            "PipelineDepth": "28"
+          }],
+        "Area": {
+          "FF": "380",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "320",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_rosen": {
+        "Latency": {
+          "LatencyBest": "28",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineIIMin": "6",
+          "PipelineIIMax": "0",
+          "PipelineII": "6 ~ 0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.808"
+        },
+        "Loops": [{
+            "Name": "func_rosen",
+            "TripCount": "",
+            "LatencyMin": "26",
+            "LatencyMax": "?",
+            "Latency": "26 ~ ?",
+            "PipelineII": "3",
+            "PipelineDepth": "27"
+          }],
+        "Area": {
+          "FF": "447",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "293",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_sch222": {
+        "Latency": {
+          "LatencyBest": "2",
+          "LatencyAvg": "",
+          "LatencyWorst": "96",
+          "PipelineIIMin": "1",
+          "PipelineIIMax": "95",
+          "PipelineII": "1 ~ 95",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "7.014"
+        },
+        "Loops": [{
+            "Name": "func_sch222",
+            "TripCount": "",
+            "LatencyMin": "0",
+            "LatencyMax": "94",
+            "Latency": "0 ~ 94",
+            "PipelineII": "3",
+            "PipelineDepth": "5"
+          }],
+        "Area": {
+          "FF": "76",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "163",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_sch221": {
+        "Latency": {
+          "LatencyBest": "2",
+          "LatencyAvg": "",
+          "LatencyWorst": "96",
+          "PipelineIIMin": "1",
+          "PipelineIIMax": "95",
+          "PipelineII": "1 ~ 95",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "7.014"
+        },
+        "Loops": [{
+            "Name": "func_sch221",
+            "TripCount": "",
+            "LatencyMin": "0",
+            "LatencyMax": "94",
+            "Latency": "0 ~ 94",
+            "PipelineII": "3",
+            "PipelineDepth": "5"
+          }],
+        "Area": {
+          "FF": "76",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "163",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_sch12_inner": {
+        "Latency": {
+          "LatencyBest": "6",
+          "LatencyAvg": "",
+          "LatencyWorst": "96",
+          "PipelineIIMin": "5",
+          "PipelineIIMax": "95",
+          "PipelineII": "5 ~ 95",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "7.014"
+        },
+        "Loops": [{
+            "Name": "func_sch12_inner",
+            "TripCount": "",
+            "LatencyMin": "4",
+            "LatencyMax": "94",
+            "Latency": "4 ~ 94",
+            "PipelineII": "3",
+            "PipelineDepth": "5"
+          }],
+        "Area": {
+          "FF": "44",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "119",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_ackley": {
+        "Latency": {
+          "LatencyBest": "2",
+          "LatencyAvg": "",
+          "LatencyWorst": "108",
+          "PipelineIIMin": "1",
+          "PipelineIIMax": "96",
+          "PipelineII": "1 ~ 96",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.810"
+        },
+        "Loops": [{
+            "Name": "func_ackley",
+            "TripCount": "",
+            "LatencyMin": "0",
+            "LatencyMax": "106",
+            "Latency": "0 ~ 106",
+            "PipelineII": "3",
+            "PipelineDepth": "17"
+          }],
+        "Area": {
+          "FF": "244",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "287",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_func_sphere": {
+        "Latency": {
+          "LatencyBest": "10",
+          "LatencyAvg": "",
+          "LatencyWorst": "100",
+          "PipelineIIMin": "6",
+          "PipelineIIMax": "96",
+          "PipelineII": "6 ~ 96",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.713"
+        },
+        "Loops": [{
+            "Name": "func_sphere",
+            "TripCount": "",
+            "LatencyMin": "8",
+            "LatencyMax": "98",
+            "Latency": "8 ~ 98",
+            "PipelineII": "3",
+            "PipelineDepth": "9"
+          }],
+        "Area": {
+          "FF": "79",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "135",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_216_6": {
+        "Latency": {
+          "LatencyBest": "2",
+          "LatencyAvg": "",
+          "LatencyWorst": "33",
+          "PipelineIIMin": "1",
+          "PipelineIIMax": "32",
+          "PipelineII": "1 ~ 32",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "2.803"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_216_6",
+            "TripCount": "",
+            "LatencyMin": "0",
+            "LatencyMax": "31",
+            "Latency": "0 ~ 31",
+            "PipelineII": "1",
+            "PipelineDepth": "2"
+          }],
+        "Area": {
+          "FF": "20",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "117",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_235_7": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "2.803"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_235_7",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "1",
+            "PipelineDepth": "2"
+          }],
+        "Area": {
+          "FF": "13",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "108",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_259_8": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "3.751"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_259_8",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "1",
+            "PipelineDepth": "2"
+          }],
+        "Area": {
+          "FF": "73",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "248",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga_Pipeline_VITIS_LOOP_287_9": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "0",
+          "PipelineDepth": "",
+          "PipelineType": "loop auto-rewind stp (delay=0 clock cycles(s))"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "3.751"
+        },
+        "Loops": [{
+            "Name": "VITIS_LOOP_287_9",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "1",
+            "PipelineDepth": "2"
+          }],
+        "Area": {
+          "FF": "69",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "~0",
+          "LUT": "248",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      },
+      "de_cheb_chaos_fpga": {
+        "Latency": {
+          "LatencyBest": "",
+          "LatencyAvg": "",
+          "LatencyWorst": "",
+          "PipelineII": "",
+          "PipelineDepth": "",
+          "PipelineType": "no"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "7.241"
+        },
+        "Loops": [{
+            "Name": "GEN_LOOP",
+            "TripCount": "",
+            "Latency": "",
+            "PipelineII": "",
+            "PipelineDepth": "",
+            "Loops": [{
+                "Name": "POP_LOOP",
+                "TripCount": "",
+                "Latency": "",
+                "PipelineII": "",
+                "PipelineDepth": "",
+                "Loops": [{
+                    "Name": "func_sch12",
+                    "TripCount": "",
+                    "Latency": "",
+                    "PipelineII": "",
+                    "PipelineDepthMin": "58",
+                    "PipelineDepthMax": "148",
+                    "PipelineDepth": "58 ~ 148"
+                  }]
+              }]
+          }],
+        "Area": {
+          "BRAM_18K": "16",
+          "AVAIL_BRAM": "288",
+          "UTIL_BRAM": "5",
+          "DSP": "53",
+          "AVAIL_DSP": "1248",
+          "UTIL_DSP": "4",
+          "FF": "18412",
+          "AVAIL_FF": "234240",
+          "UTIL_FF": "7",
+          "LUT": "34537",
+          "AVAIL_LUT": "117120",
+          "UTIL_LUT": "29",
+          "URAM": "0",
+          "AVAIL_URAM": "64",
+          "UTIL_URAM": "0"
+        }
+      }
+    }
+  },
+  "GenerateBdFiles": "0",
+  "GenData": {
+    "DataVersion": "0.2",
+    "Time": "2026-03-02 20:46:31 CST",
+    "ToolName": "vitis_hls",
+    "ToolVersion": "2024.2.2"
+  }
+}

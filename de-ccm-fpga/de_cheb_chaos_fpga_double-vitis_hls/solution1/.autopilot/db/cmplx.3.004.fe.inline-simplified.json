@@ -1,0 +1,93 @@
+{
+  "0": {
+    "basicblocks": 143,
+    "calls": "3 6 2 5 1 5 4 1 5 4 4 1 5 4 5 5 1 1 6 6",
+    "file": "de_cheb_chaos_fpga.cpp",
+    "fileloc": 11,
+    "instructions": 716,
+    "loads": {
+      "G": 3,
+      "L": 18,
+      "T": 11
+    },
+    "name": "de_cheb_chaos_fpga",
+    "stores": {
+      "L": 24,
+      "T": 6
+    },
+    "total_instructions": 2752
+  },
+  "1": {
+    "basicblocks": 13,
+    "calls": "",
+    "file": "hls_hotbm.h",
+    "fileloc": 209,
+    "instructions": 214,
+    "loads": {
+      "G": 8
+    },
+    "name": "sin_or_cos<float>",
+    "total_instructions": 214
+  },
+  "2": {
+    "basicblocks": 5,
+    "calls": "",
+    "file": "de_chebyshev_chaos_hls_funcs.cpp",
+    "fileloc": 242,
+    "instructions": 43,
+    "loads": {
+      "G": 1,
+      "L": 4
+    },
+    "name": "Rand_Seq_Integer",
+    "stores": {
+      "G": 1,
+      "L": 4
+    },
+    "total_instructions": 43
+  },
+  "3": {
+    "basicblocks": 55,
+    "calls": "1 1",
+    "file": "de_chebyshev_chaos_hls_funcs.cpp",
+    "fileloc": 273,
+    "instructions": 279,
+    "loads": {
+      "G": 1,
+      "L": 15
+    },
+    "name": "initialize_population",
+    "stores": {
+      "G": 3,
+      "L": 5
+    },
+    "total_instructions": 707
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "lib_floatconversion.cpp",
+    "fileloc": 51,
+    "instructions": 24,
+    "name": "__hls_fptosi_float_i32",
+    "total_instructions": 24
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "fabsfloat.cpp",
+    "fileloc": 10,
+    "instructions": 8,
+    "name": "fabsf",
+    "total_instructions": 8
+  },
+  "6": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "lib_floatconversion.cpp",
+    "fileloc": 52,
+    "instructions": 24,
+    "name": "__hls_fptosi_float_i64",
+    "total_instructions": 24
+  }
+}

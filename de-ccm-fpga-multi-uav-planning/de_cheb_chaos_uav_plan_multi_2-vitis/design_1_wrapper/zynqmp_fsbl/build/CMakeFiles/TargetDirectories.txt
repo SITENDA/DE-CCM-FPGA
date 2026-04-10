@@ -1,0 +1,3 @@
+/home/amos/final_uav_version/vitis/de_cheb_chaos_uav_plan_multi_2-vitis/design_1_wrapper/zynqmp_fsbl/build/CMakeFiles/fsbl.elf.dir
+/home/amos/final_uav_version/vitis/de_cheb_chaos_uav_plan_multi_2-vitis/design_1_wrapper/zynqmp_fsbl/build/CMakeFiles/edit_cache.dir
+/home/amos/final_uav_version/vitis/de_cheb_chaos_uav_plan_multi_2-vitis/design_1_wrapper/zynqmp_fsbl/build/CMakeFiles/rebuild_cache.dir

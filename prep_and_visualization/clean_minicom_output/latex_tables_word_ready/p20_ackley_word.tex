@@ -1,0 +1,27 @@
+\documentclass{article}
+\usepackage{amsmath}
+\begin{document}
+
+\section*{Table: Statistical comparison of optimization results for Ackley at population size 20. The FPGA implementation is reported as DE-CCM-FPGA.}
+
+\begin{center}
+\begin{tabular}{|l|r|r|r|r|r|}
+\hline
+Algorithm & Mean & Best & Std & Mean Time & $p$-value \\
+\hline
+PSO & 2.87182e+00 & 2.232 & 0.281 & 0.048 & 1.57052e-04 \\
+DE & 3.17743e-07 & 0.000 & 0.000 & 0.335 & 1.57052e-04 \\
+GA & 2.64865e+00 & 2.260 & 0.318 & 0.418 & 1.57052e-04 \\
+GSA & -2.09945e-10 & -0.000 & 0.000 & 0.300 & 1.57052e-04 \\
+BA & 1.95838e+01 & 18.919 & 0.421 & 0.105 & 1.57052e-04 \\
+BH & 1.85875e+00 & 0.372 & 0.564 & 0.072 & 1.57052e-04 \\
+SCA & 1.21356e-02 & 0.000 & 0.015 & 0.151 & 1.57052e-04 \\
+CICMS & 5.74234e-01 & 0.000 & 0.779 & 0.588 & 4.49692e-01 \\
+DE-CCM-FPGA & 1.35422e-05 & 0.000 & 0.000 & 0.071 & -- \\
+\hline
+\end{tabular}
+\end{center}
+
+\textbf{Table:} Statistical comparison of optimization results for Ackley at population size 20. The FPGA implementation is reported as DE-CCM-FPGA.
+
+\end{document}

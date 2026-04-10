@@ -1,0 +1,44 @@
+[
+  {
+    "functionLabel": "",
+    "functionName": "de_cheb_chaos_fpga",
+    "id": 0,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "de_cheb_chaos_fpga"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "/home/amos/sw_comparables/hls/de_cheb_chaos_fpga_double-vitis_hls/solution1/directives.tcl",
+    "sourceLine": 7,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "de_cheb_chaos_fpga",
+    "id": 1,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "de_cheb_chaos_fpga"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "/home/amos/sw_comparables/hls/de_cheb_chaos_fpga_double-vitis_hls/solution1/csynth.tcl",
+    "sourceLine": 19,
+    "success": true
+  }
+]

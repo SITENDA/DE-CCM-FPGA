@@ -1,0 +1,1 @@
+set(DRIVER_LIST avbuf;axidma;axipmon;canps;clockps;common;coresightps_dcc;csudma;ddrcpsu;de_cheb_chaos_uav_plan;dpdma;dppsu;emacps;gpiops;iicps;ipipsu;pciepsu;qspipsu;resetps;rtcpsu;scugic;sdps;sysmonpsu;ttcps;uartps;usbpsu;video_common;zdma)

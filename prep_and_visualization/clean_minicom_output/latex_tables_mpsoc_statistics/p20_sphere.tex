@@ -1,0 +1,22 @@
+\begin{table*}[htbp]
+\centering
+\caption{Statistical comparison of optimization results for Sphere at population size 20. The FPGA implementation is reported as DE-CCM-FPGA.}
+\label{tab:stats_pop20_sphere}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Algorithm & Mean & Best & Std & Mean Time & $p$-value \\
+\midrule
+PSO & 5.92129e-02 & 0.032 & 0.022 & 0.036 & 1.57052e-04 \\
+DE & 2.65309e-15 & 0.000 & 0.000 & 0.317 & 1.57052e-04 \\
+GA & 7.15902e-02 & 0.034 & 0.024 & 0.414 & 1.57052e-04 \\
+GSA & -2.55604e-09 & -0.000 & 0.000 & 0.296 & 1.30570e-01 \\
+BA & 1.16864e+02 & 82.049 & 18.282 & 0.093 & 1.57052e-04 \\
+BH & 1.48270e-07 & 0.000 & 0.000 & 0.057 & 1.57052e-04 \\
+SCA & 9.23913e-05 & 0.000 & 0.000 & 0.135 & 1.57052e-04 \\
+CICMS & 6.65679e-17 & 0.000 & 0.000 & 0.587 & 1.57052e-04 \\
+DE-CCM-FPGA & 0.00000e+00 & 0.000 & 0.000 & 0.071 & -- \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

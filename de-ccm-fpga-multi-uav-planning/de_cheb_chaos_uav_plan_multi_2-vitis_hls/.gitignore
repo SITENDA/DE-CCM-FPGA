@@ -1,0 +1,52 @@
+# Vivado project folder structure
+*.log
+*.jou
+*.drc
+*.rpt
+*.tcl
+
+# Vivado IP generated files
+*.xpr
+*.xise
+*.bin
+*.bit
+*.bin
+
+# Vivado settings & configuration files (generated)
+*.xpfm
+*.xpr
+*.runs/
+*.hw/
+*.sim/
+
+# Build outputs
+debug/
+release/
+
+# Temporary files
+.vscode/
+*.bak
+*.swp
+*.swo
+
+# Vivado simulation files
+*.vcd
+*.wdb
+*.wcfg
+
+# Vivado hardware management
+*.hw
+*.hdf
+
+# Vivado Design Checkpoints
+*.checkpoint/
+
+# IP Cores (if not manually managed)
+ip/
+
+# User-generated files (optional, depending on your workflow)
+*.xml
+*.psd
+*.jpg
+*.png
+*.pdf

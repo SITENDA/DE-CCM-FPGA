@@ -1,0 +1,4 @@
+domain_path: /home/amos/sw_comparables/vitis/de_cheb_chaos_fpga_double-vitis/design_1_wrapper/zynqmp_fsbl/zynqmp_fsbl_bsp
+app_src_dir: /tools/Xilinx/Vitis/2024.2/data/embeddedsw/lib/sw_apps/zynqmp_fsbl
+template: zynqmp_fsbl
+lang: c

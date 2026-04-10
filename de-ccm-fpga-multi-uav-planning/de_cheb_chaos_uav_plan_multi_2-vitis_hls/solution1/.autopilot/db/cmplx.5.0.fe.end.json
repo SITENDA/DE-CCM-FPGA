@@ -1,0 +1,461 @@
+{
+    "1": {
+        "name": "de_cheb_chaos_uav_plan_Pipeline_FORCE_MUTATION_LOOP",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/de_cheb_chaos_uav_plan.cpp",
+        "fileloc": "290",
+        "instructions": "1863",
+        "total_instructions": "2040",
+        "calls": "18 24 24",
+        "basicblocks": "241",
+        "loads": {
+            "G": "15",
+            "L": "130"
+        },
+        "stores": {
+            "G": "1",
+            "L": "260"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "0": {
+        "name": "de_cheb_chaos_uav_plan",
+        "file": "de_cheb_chaos_uav_plan.cpp",
+        "fileloc": "15",
+        "instructions": "725",
+        "total_instructions": "11908",
+        "calls": "2 15 25 17 5 23 12 24 14 22 18 24 10 18 24 24 24 6 1 26 19 13 17 4 16 7",
+        "basicblocks": "16",
+        "loads": {
+            "G": "8",
+            "L": "155"
+        },
+        "stores": {
+            "G": "4",
+            "L": "4"
+        },
+        "loops": {
+            "L": "2",
+            "N": "1"
+        }
+    },
+    "2": {
+        "name": "load_environment_from_stream",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/load_environment_from_stream.cpp",
+        "fileloc": "5",
+        "instructions": "152",
+        "total_instructions": "397",
+        "calls": "20",
+        "basicblocks": "1",
+        "loads": {
+            "L": "5"
+        },
+        "stores": {
+            "G": "128"
+        }
+    },
+    "3": {
+        "name": "GenerateIndividual_HLS_Pipeline_GEN_PATH",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/GenerateIndividual.cpp",
+        "fileloc": "10",
+        "instructions": "186",
+        "total_instructions": "186",
+        "calls": "",
+        "basicblocks": "47",
+        "loads": {
+            "G": "34",
+            "L": "5"
+        },
+        "stores": {
+            "G": "2",
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "4": {
+        "name": "de_cheb_chaos_uav_plan_Pipeline_VITIS_LOOP_509_8",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/de_cheb_chaos_uav_plan.cpp",
+        "fileloc": "509",
+        "instructions": "30",
+        "total_instructions": "30",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "5": {
+        "name": "de_cheb_chaos_uav_plan_Pipeline_VITIS_LOOP_175_1",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/de_cheb_chaos_uav_plan.cpp",
+        "fileloc": "175",
+        "instructions": "30",
+        "total_instructions": "30",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "6": {
+        "name": "de_cheb_chaos_uav_plan_Pipeline_MUTATION_LOOP",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/de_cheb_chaos_uav_plan.cpp",
+        "fileloc": "280",
+        "instructions": "2889",
+        "total_instructions": "3066",
+        "calls": "18 24 24",
+        "basicblocks": "212",
+        "loads": {
+            "G": "13",
+            "L": "264"
+        },
+        "stores": {
+            "G": "1",
+            "L": "270"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "7": {
+        "name": "stream_axilite_signals",
+        "file": "stream_data_out.cpp",
+        "fileloc": "61",
+        "instructions": "126",
+        "total_instructions": "126",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "8": {
+        "name": "CalculateMultiObjectiveFitness_HLS_Pipeline_MAIN_LOOP",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/CalculateMultiObjectiveFitness.cpp",
+        "fileloc": "24",
+        "instructions": "236",
+        "total_instructions": "236",
+        "calls": "",
+        "basicblocks": "30",
+        "loads": {
+            "G": "5",
+            "L": "38"
+        },
+        "stores": {
+            "L": "48"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "9": {
+        "name": "CalculateMultiObjectiveFitness_HLS.1_Pipeline_MAIN_LOOP",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/CalculateMultiObjectiveFitness.cpp",
+        "fileloc": "24",
+        "instructions": "240",
+        "total_instructions": "240",
+        "calls": "",
+        "basicblocks": "30",
+        "loads": {
+            "G": "6",
+            "L": "38"
+        },
+        "stores": {
+            "L": "48"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "10": {
+        "name": "de_cheb_chaos_uav_plan_Pipeline_VITIS_LOOP_265_3",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/de_cheb_chaos_uav_plan.cpp",
+        "fileloc": "263",
+        "instructions": "59",
+        "total_instructions": "59",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "9"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "11": {
+        "name": "Rand_Seq_Integer_Pipeline_SHUFFLE_LOOP",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/random_sequence_generator.cpp",
+        "fileloc": "50",
+        "instructions": "1830",
+        "total_instructions": "1830",
+        "calls": "",
+        "basicblocks": "263",
+        "loads": {
+            "L": "387"
+        },
+        "stores": {
+            "L": "643"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "12": {
+        "name": "CalculateMultiObjectiveFitness_HLS.1",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/CalculateMultiObjectiveFitness.cpp",
+        "fileloc": "4",
+        "instructions": "248",
+        "total_instructions": "488",
+        "calls": "9",
+        "basicblocks": "17",
+        "loads": {
+            "G": "14",
+            "L": "16"
+        }
+    },
+    "13": {
+        "name": "de_cheb_chaos_uav_plan_Pipeline_VITIS_LOOP_476_6",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/de_cheb_chaos_uav_plan.cpp",
+        "fileloc": "476",
+        "instructions": "30",
+        "total_instructions": "30",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "G": "2",
+            "L": "1"
+        },
+        "stores": {
+            "G": "1",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "14": {
+        "name": "de_cheb_chaos_uav_plan_Pipeline_VITIS_LOOP_232_2",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/de_cheb_chaos_uav_plan.cpp",
+        "fileloc": "232",
+        "instructions": "46",
+        "total_instructions": "46",
+        "calls": "",
+        "basicblocks": "14",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "10"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "15": {
+        "name": "de_cheb_chaos_uav_plan_Pipeline_INIT_POP_BEST_LOOP",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/de_cheb_chaos_uav_plan.cpp",
+        "fileloc": "109",
+        "instructions": "50",
+        "total_instructions": "50",
+        "calls": "",
+        "basicblocks": "5",
+        "loads": {
+            "G": "1",
+            "L": "4"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "16": {
+        "name": "de_cheb_chaos_uav_plan_Pipeline_CLEAR_STREAM_LOOP",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/de_cheb_chaos_uav_plan.cpp",
+        "fileloc": "534",
+        "instructions": "19",
+        "total_instructions": "19",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "17": {
+        "name": "pack_individual_bits",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/stream_data_out.cpp",
+        "fileloc": "137",
+        "instructions": "114",
+        "total_instructions": "337",
+        "calls": "21",
+        "basicblocks": "32",
+        "loads": {
+            "L": "23"
+        }
+    },
+    "18": {
+        "name": "sin_or_cos<float>",
+        "file": "hls_hotbm.h",
+        "fileloc": "209",
+        "instructions": "131",
+        "total_instructions": "131",
+        "calls": "",
+        "basicblocks": "1",
+        "loads": {
+            "G": "4"
+        }
+    },
+    "19": {
+        "name": "de_cheb_chaos_uav_plan_Pipeline_VITIS_LOOP_458_5",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/de_cheb_chaos_uav_plan.cpp",
+        "fileloc": "458",
+        "instructions": "31",
+        "total_instructions": "31",
+        "calls": "",
+        "basicblocks": "7",
+        "loads": {
+            "G": "1",
+            "L": "1"
+        },
+        "stores": {
+            "G": "2",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "20": {
+        "name": "load_environment_from_stream_Pipeline_BRAM_INITIALIZATION",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/load_environment_from_stream.cpp",
+        "fileloc": "37",
+        "instructions": "245",
+        "total_instructions": "245",
+        "calls": "",
+        "basicblocks": "27",
+        "loads": {
+            "G": "7",
+            "L": "6"
+        },
+        "stores": {
+            "G": "46",
+            "L": "24"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "21": {
+        "name": "pack_individual_bits_Pipeline_PACK_LOOP",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/stream_data_out.cpp",
+        "fileloc": "145",
+        "instructions": "223",
+        "total_instructions": "223",
+        "calls": "",
+        "basicblocks": "29",
+        "loads": {
+            "G": "1",
+            "L": "15"
+        },
+        "stores": {
+            "L": "18"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "22": {
+        "name": "Rand_Seq_Integer",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/random_sequence_generator.cpp",
+        "fileloc": "44",
+        "instructions": "1164",
+        "total_instructions": "2994",
+        "calls": "11",
+        "basicblocks": "257",
+        "loads": {
+            "L": "257"
+        },
+        "stores": {
+            "L": "128"
+        }
+    },
+    "23": {
+        "name": "GenerateIndividual_HLS",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/GenerateIndividual.cpp",
+        "fileloc": "4",
+        "instructions": "33",
+        "total_instructions": "219",
+        "calls": "3",
+        "basicblocks": "6",
+        "loads": {
+            "G": "2",
+            "L": "1"
+        },
+        "stores": {
+            "G": "1"
+        }
+    },
+    "24": {
+        "name": "__hls_fptosi_float_i32",
+        "file": "lib_floatconversion.cpp",
+        "fileloc": "51",
+        "instructions": "23",
+        "total_instructions": "23",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "25": {
+        "name": "de_cheb_chaos_uav_plan_Pipeline_STORE_GEN0_BEST",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/de_cheb_chaos_uav_plan.cpp",
+        "fileloc": "130",
+        "instructions": "30",
+        "total_instructions": "30",
+        "calls": "",
+        "basicblocks": "5",
+        "loads": {
+            "G": "2",
+            "L": "1"
+        },
+        "stores": {
+            "G": "1",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "26": {
+        "name": "CalculateMultiObjectiveFitness_HLS",
+        "file": "de_cheb_chaos_uav_plan_multi_2-vitis_hls\/CalculateMultiObjectiveFitness.cpp",
+        "fileloc": "4",
+        "instructions": "241",
+        "total_instructions": "477",
+        "calls": "8",
+        "basicblocks": "17",
+        "loads": {
+            "G": "12",
+            "L": "16"
+        }
+    }
+}

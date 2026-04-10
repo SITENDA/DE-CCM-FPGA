@@ -1,0 +1,22 @@
+\begin{table*}[htbp]
+\centering
+\caption{Statistical comparison of optimization results for Schwefel 2.22 at population size 50. The FPGA implementation is reported as DE-CCM-FPGA.}
+\label{tab:stats_pop50_schwefel_2_22}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Algorithm & Mean & Best & Std & Mean Time & $p$-value \\
+\midrule
+PSO & 2.70741e-01 & 1.46548e-01 & 8.17354e-02 & 7.13709e-02 & 1.57052e-04 \\
+DE & 4.99148e-08 & 2.88702e-08 & 1.25607e-08 & 8.06503e-01 & 1.57052e-04 \\
+GA & 1.24766e-01 & 6.81183e-03 & 1.41175e-01 & 8.96597e-01 & 1.57052e-04 \\
+GSA & 2.94647e-10 & -1.25042e-09 & 1.65311e-09 & 1.52224e+00 & 4.49692e-01 \\
+BA & 3.22321e+04 & 6.87682e+01 & 9.16069e+04 & 2.31117e-01 & 1.57052e-04 \\
+BH & 8.71762e-06 & 6.34685e-08 & 1.42347e-05 & 1.23425e-01 & 1.57052e-04 \\
+SCA & 4.93461e-06 & 5.86476e-09 & 5.89023e-06 & 3.15345e-01 & 1.57052e-04 \\
+CICMS & 1.48071e-10 & 3.26794e-11 & 8.68995e-11 & 1.56618e+00 & 1.57052e-04 \\
+DE-CCM-FPGA & 0.00000e+00 & 0.00000e+00 & 0.00000e+00 & 1.59716e-01 & -- \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

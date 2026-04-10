@@ -1,0 +1,157 @@
+{
+  "0": {
+    "basicblocks": 661,
+    "calls": "9 5 4 1 7 6 2 10 7 2 10 7 7 7 7 10 10 2 10 7 2 10 7 7 10 8 1 3 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10",
+    "file": "de_cheb_chaos_uav_plan.cpp",
+    "fileloc": 15,
+    "instructions": 3244,
+    "loads": {
+      "G": 40,
+      "L": 33
+    },
+    "name": "de_cheb_chaos_uav_plan",
+    "stores": {
+      "G": 8,
+      "L": 68
+    },
+    "total_instructions": 9013
+  },
+  "1": {
+    "basicblocks": 45,
+    "calls": "",
+    "file": "stream_data_out.cpp",
+    "fileloc": 136,
+    "instructions": 138,
+    "loads": {
+      "L": 1
+    },
+    "name": "pack_individual_bits",
+    "stores": {
+      "L": 30
+    },
+    "total_instructions": 138
+  },
+  "10": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "fabsfloat.cpp",
+    "fileloc": 10,
+    "instructions": 8,
+    "name": "fabsf",
+    "total_instructions": 8
+  },
+  "2": {
+    "basicblocks": 12,
+    "calls": "",
+    "file": "hls_hotbm.h",
+    "fileloc": 209,
+    "instructions": 197,
+    "loads": {
+      "G": 4
+    },
+    "name": "sin_or_cos<float>",
+    "total_instructions": 197
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "stream_data_out.cpp",
+    "fileloc": 61,
+    "instructions": 244,
+    "name": "stream_axilite_signals",
+    "stores": {
+      "L": 63
+    },
+    "total_instructions": 244
+  },
+  "4": {
+    "basicblocks": 61,
+    "calls": "",
+    "file": "CalculateMultiObjectiveFitness.cpp",
+    "fileloc": 3,
+    "instructions": 476,
+    "loads": {
+      "G": 12,
+      "L": 32
+    },
+    "name": "CalculateMultiObjectiveFitness_HLS",
+    "stores": {
+      "L": 24
+    },
+    "total_instructions": 476
+  },
+  "5": {
+    "basicblocks": 54,
+    "calls": "",
+    "file": "GenerateIndividual.cpp",
+    "fileloc": 3,
+    "instructions": 199,
+    "loads": {
+      "G": 36,
+      "L": 1
+    },
+    "name": "GenerateIndividual_HLS",
+    "stores": {
+      "G": 3,
+      "L": 1
+    },
+    "total_instructions": 199
+  },
+  "6": {
+    "basicblocks": 517,
+    "calls": "",
+    "file": "random_sequence_generator.cpp",
+    "fileloc": 43,
+    "instructions": 1950,
+    "loads": {
+      "L": 129
+    },
+    "name": "Rand_Seq_Integer",
+    "stores": {
+      "L": 129
+    },
+    "total_instructions": 1950
+  },
+  "7": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "lib_floatconversion.cpp",
+    "fileloc": 51,
+    "instructions": 24,
+    "name": "__hls_fptosi_float_i32",
+    "total_instructions": 24
+  },
+  "8": {
+    "basicblocks": 61,
+    "calls": "",
+    "file": "CalculateMultiObjectiveFitness.cpp",
+    "fileloc": 3,
+    "instructions": 462,
+    "loads": {
+      "G": 12,
+      "L": 29
+    },
+    "name": "CalculateMultiObjectiveFitness_HLS",
+    "stores": {
+      "L": 24
+    },
+    "total_instructions": 462
+  },
+  "9": {
+    "basicblocks": 27,
+    "calls": "",
+    "file": "load_environment_from_stream.cpp",
+    "fileloc": 4,
+    "instructions": 358,
+    "loads": {
+      "G": 7,
+      "L": 8
+    },
+    "name": "load_environment_from_stream",
+    "stores": {
+      "G": 174,
+      "L": 6
+    },
+    "total_instructions": 358
+  }
+}

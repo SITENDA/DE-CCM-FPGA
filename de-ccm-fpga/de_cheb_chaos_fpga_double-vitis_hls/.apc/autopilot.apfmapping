@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autopilotfilemapping:AutoPilotFileMapping xmlns:autopilotfilemapping="www.autoesl.com/autopilotfilemapping">
+  <source>
+    <originFiles name="de_cheb_chaos_fpga.cpp" path="/home/amos/sw_comparables/hls/de_cheb_chaos_fpga_double-vitis_hls/de_cheb_chaos_fpga.cpp"/>
+    <originFiles name="de_cheb_chaos_fpga.h" path="/home/amos/sw_comparables/hls/de_cheb_chaos_fpga_double-vitis_hls/de_cheb_chaos_fpga.h"/>
+    <originFiles name="de_chebyshev_chaos_hls_funcs.cpp" path="/home/amos/sw_comparables/hls/de_cheb_chaos_fpga_double-vitis_hls/de_chebyshev_chaos_hls_funcs.cpp"/>
+    <originFiles name="de_chebyshev_chaos_hls_funcs.h" path="/home/amos/sw_comparables/hls/de_cheb_chaos_fpga_double-vitis_hls/de_chebyshev_chaos_hls_funcs.h"/>
+  </source>
+  <testbench>
+    <originFiles name="de_cheb_chaos_fpga-tb.cpp" path="/home/amos/sw_comparables/hls/de_cheb_chaos_fpga_double-vitis_hls/de_cheb_chaos_fpga-tb.cpp"/>
+  </testbench>
+</autopilotfilemapping:AutoPilotFileMapping>

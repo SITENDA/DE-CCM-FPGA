@@ -1,0 +1,18 @@
+=== RUN METADATA ===
+Time Seed: 89067065
+
+--- Geometry ---
+Start: (42.8682, 533.2134)
+Target: (2906.4324, 533.2134)
+
+--- Search Space ---
+Num Dimensions: 54
+Init Words: 9142
+
+--- Timing ---
+T0 Equivalent: 0.16503285
+Elapsed Cycles: 93997145
+Elapsed Time (s): 2.81994255
+Normalized Time: 17.08715897
+
+====================

@@ -1,0 +1,95 @@
+# ===============================
+# OS / SYSTEM
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# IDEs
+# ===============================
+.vscode/
+.idea/
+*.iml
+
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+
+# ===============================
+# MATLAB / Figures
+# ===============================
+*.fig
+*.asv
+
+# ===============================
+# Logs / Temp
+# ===============================
+*.log
+*.tmp
+
+# ===============================
+# Large Data (DO NOT PUSH)
+# ===============================
+*.zip
+*.bin
+*.npy
+*.xlsx
+*.xls
+
+# ===============================
+# FPGA / Vivado / Vitis (VERY IMPORTANT)
+# ===============================
+# Build artifacts
+*.jou
+*.log
+*.str
+*.pb
+*.cache
+*.runs/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.Xil/
+
+# Exported hardware builds
+*.bit
+*.bin
+*.elf
+
+# Vitis
+workspace/
+Debug/
+Release/
+
+# ===============================
+# Results / Generated Outputs
+# ===============================
+results_*/
+plots/
+output/
+from_fpga/
+
+# ===============================
+# Large datasets inside projects
+# ===============================
+prep_and_visualization/clean_minicom_output/data/
+prep_and_visualization/clean_minicom_output/data.zip
+
+# ===============================
+# Optional: Keep ONLY necessary CSV (if large, ignore)
+# ===============================
+# *.csv
+
+# ===============================
+# Keep important files
+# ===============================
+!README.md
+!LICENSE

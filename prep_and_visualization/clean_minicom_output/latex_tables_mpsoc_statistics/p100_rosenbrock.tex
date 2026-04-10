@@ -1,0 +1,22 @@
+\begin{table*}[htbp]
+\centering
+\caption{Statistical comparison of optimization results for Rosenbrock at population size 100. The FPGA implementation is reported as DE-CCM-FPGA.}
+\label{tab:stats_pop100_rosenbrock}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Algorithm & Mean & Best & Std & Mean Time & $p$-value \\
+\midrule
+PSO & 4.94466e+01 & 25.486 & 25.795 & 0.138 & 8.20596e-01 \\
+DE & 2.55320e+01 & 23.712 & 0.642 & 1.748 & 1.57052e-04 \\
+GA & 2.75387e+01 & 26.040 & 0.787 & 1.695 & 3.19710e-03 \\
+GSA & 7.86982e-01 & 0.764 & 0.016 & 5.891 & 1.57052e-04 \\
+BA & 2.75506e+03 & 1418.285 & 832.341 & 0.426 & 1.57052e-04 \\
+BH & 2.65521e+01 & 25.282 & 0.481 & 0.243 & 1.57052e-04 \\
+SCA & 2.74368e+01 & 26.800 & 0.442 & 0.608 & 2.85118e-04 \\
+CICMS & 2.41927e+01 & 20.431 & 1.410 & 3.529 & 1.57052e-04 \\
+DE-CCM-FPGA & 2.86310e+01 & 27.824 & 0.317 & 0.367 & -- \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

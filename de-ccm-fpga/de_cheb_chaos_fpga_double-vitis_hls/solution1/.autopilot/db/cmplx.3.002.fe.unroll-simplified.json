@@ -1,0 +1,434 @@
+{
+  "0": {
+    "basicblocks": 89,
+    "calls": "13 34 21 7 32 23 32 17 23 32 17 17 23 32 17 32 32 19 10 19 34 21 26 34 36",
+    "file": "de_cheb_chaos_fpga.cpp",
+    "fileloc": 11,
+    "instructions": 669,
+    "loads": {
+      "G": 3,
+      "L": 18,
+      "T": 11
+    },
+    "name": "de_cheb_chaos_fpga",
+    "stores": {
+      "L": 24,
+      "T": 6
+    },
+    "total_instructions": 4494
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_normalize.h",
+    "fileloc": 69,
+    "instructions": 5,
+    "name": "clz<29, 58, 0>",
+    "total_instructions": 5
+  },
+  "10": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "sqrtfloat.cpp",
+    "fileloc": 11,
+    "instructions": 2,
+    "name": "sqrtf",
+    "total_instructions": 2
+  },
+  "11": {
+    "basicblocks": 6,
+    "calls": "35 18 2 1",
+    "file": "hls_range_redux.h",
+    "fileloc": 431,
+    "instructions": 67,
+    "loads": {
+      "L": 3
+    },
+    "name": "range_redux_payne_hanek_hotbm<29, float, 29, 29>",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 100
+  },
+  "12": {
+    "basicblocks": 1,
+    "calls": "35 3",
+    "file": "hls_copysign.h",
+    "fileloc": 10,
+    "instructions": 7,
+    "name": "generic_copysign<float>",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 31
+  },
+  "13": {
+    "basicblocks": 45,
+    "calls": "32 32 19 10 19",
+    "file": "de_chebyshev_chaos_hls_funcs.cpp",
+    "fileloc": 273,
+    "instructions": 262,
+    "loads": {
+      "G": 1,
+      "L": 15
+    },
+    "name": "initialize_population",
+    "stores": {
+      "G": 3,
+      "L": 5
+    },
+    "total_instructions": 1136
+  },
+  "14": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "hls_hotbm_float.cpp",
+    "fileloc": 8,
+    "instructions": 75,
+    "loads": {
+      "G": 5,
+      "L": 4
+    },
+    "name": "sin_or_cos_approximation<29, 29>",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 75
+  },
+  "15": {
+    "basicblocks": 1,
+    "calls": "6",
+    "file": "hls_hotbm_float.cpp",
+    "fileloc": 126,
+    "instructions": 2,
+    "name": "cos",
+    "total_instructions": 395
+  },
+  "16": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 340,
+    "instructions": 6,
+    "loads": {
+      "L": 1
+    },
+    "name": "mantissa",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 6
+  },
+  "17": {
+    "basicblocks": 1,
+    "calls": "31",
+    "file": "lib_floatconversion.cpp",
+    "fileloc": 51,
+    "instructions": 2,
+    "name": "__hls_fptosi_float_i32",
+    "total_instructions": 55
+  },
+  "18": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 316,
+    "instructions": 4,
+    "loads": {
+      "L": 1
+    },
+    "name": "expv",
+    "total_instructions": 4
+  },
+  "19": {
+    "basicblocks": 1,
+    "calls": "9",
+    "file": "sincoshotbmfloat.cpp",
+    "fileloc": 44,
+    "instructions": 2,
+    "name": "cosf",
+    "total_instructions": 399
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_range_redux.h",
+    "fileloc": 373,
+    "instructions": 16,
+    "loads": {
+      "G": 1
+    },
+    "name": "table_lookup_4oPi_hotbm<23, 29>",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 16
+  },
+  "20": {
+    "basicblocks": 1,
+    "calls": "6",
+    "file": "hls_hotbm_float.cpp",
+    "fileloc": 122,
+    "instructions": 2,
+    "name": "sin",
+    "total_instructions": 395
+  },
+  "21": {
+    "basicblocks": 10,
+    "calls": "",
+    "file": "de_cheb_chaos_fpga.h",
+    "fileloc": 144,
+    "instructions": 11,
+    "name": "get_best_cost_tag",
+    "total_instructions": 11
+  },
+  "22": {
+    "basicblocks": 1,
+    "calls": "5",
+    "file": "x_hls_utils.h",
+    "fileloc": 322,
+    "instructions": 5,
+    "loads": {
+      "L": 1
+    },
+    "name": "to_float",
+    "total_instructions": 14
+  },
+  "23": {
+    "basicblocks": 1,
+    "calls": "25",
+    "file": "sincoshotbmfloat.cpp",
+    "fileloc": 31,
+    "instructions": 2,
+    "name": "sin",
+    "total_instructions": 399
+  },
+  "24": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_normalize.h",
+    "fileloc": 79,
+    "instructions": 2,
+    "name": "clz",
+    "total_instructions": 2
+  },
+  "25": {
+    "basicblocks": 1,
+    "calls": "20",
+    "file": "sincoshotbmfloat.cpp",
+    "fileloc": 9,
+    "instructions": 2,
+    "name": "sin",
+    "total_instructions": 397
+  },
+  "26": {
+    "basicblocks": 10,
+    "calls": "",
+    "file": "de_cheb_chaos_fpga.h",
+    "fileloc": 169,
+    "instructions": 11,
+    "name": "get_best_vector_tag",
+    "total_instructions": 11
+  },
+  "27": {
+    "basicblocks": 1,
+    "calls": "35 16 18 30",
+    "file": "hls_case_IEEE754.h",
+    "fileloc": 12,
+    "instructions": 30,
+    "loads": {
+      "L": 1
+    },
+    "name": "generic_cast_IEEE754<long, AP_TRN_ZERO, float>",
+    "total_instructions": 51
+  },
+  "28": {
+    "basicblocks": 1,
+    "calls": "37",
+    "file": "fabsfloat.cpp",
+    "fileloc": 6,
+    "instructions": 2,
+    "name": "fabs",
+    "total_instructions": 35
+  },
+  "29": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 336,
+    "instructions": 4,
+    "name": "set_mantissa",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 4
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "22",
+    "file": "x_hls_utils.h",
+    "fileloc": 346,
+    "instructions": 2,
+    "name": "to_ieee",
+    "total_instructions": 16
+  },
+  "30": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 349,
+    "instructions": 3,
+    "loads": {
+      "L": 1
+    },
+    "name": "__signbit",
+    "total_instructions": 3
+  },
+  "31": {
+    "basicblocks": 1,
+    "calls": "33",
+    "file": "hls_case_IEEE754.h",
+    "fileloc": 116,
+    "instructions": 2,
+    "name": "generic_cast_IEEE754<int, float>",
+    "total_instructions": 53
+  },
+  "32": {
+    "basicblocks": 1,
+    "calls": "28",
+    "file": "fabsfloat.cpp",
+    "fileloc": 10,
+    "instructions": 2,
+    "name": "fabsf",
+    "total_instructions": 37
+  },
+  "33": {
+    "basicblocks": 1,
+    "calls": "35 16 18 30",
+    "file": "hls_case_IEEE754.h",
+    "fileloc": 12,
+    "instructions": 30,
+    "loads": {
+      "L": 1
+    },
+    "name": "generic_cast_IEEE754<int, AP_TRN_ZERO, float>",
+    "total_instructions": 51
+  },
+  "34": {
+    "basicblocks": 1,
+    "calls": "4",
+    "file": "lib_floatconversion.cpp",
+    "fileloc": 52,
+    "instructions": 2,
+    "name": "__hls_fptosi_float_i64",
+    "total_instructions": 55
+  },
+  "35": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 283,
+    "instructions": 8,
+    "name": "fp_struct",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 8
+  },
+  "36": {
+    "basicblocks": 10,
+    "calls": "",
+    "file": "de_cheb_chaos_fpga.h",
+    "fileloc": 194,
+    "instructions": 11,
+    "name": "get_final_cost_tag",
+    "total_instructions": 11
+  },
+  "37": {
+    "basicblocks": 1,
+    "calls": "12",
+    "file": "hls_fabs.h",
+    "fileloc": 12,
+    "instructions": 2,
+    "name": "generic_fabs<float>",
+    "total_instructions": 33
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "27",
+    "file": "hls_case_IEEE754.h",
+    "fileloc": 116,
+    "instructions": 2,
+    "name": "generic_cast_IEEE754<long, float>",
+    "total_instructions": 53
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 309,
+    "instructions": 9,
+    "loads": {
+      "L": 3
+    },
+    "name": "data",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 9
+  },
+  "6": {
+    "basicblocks": 18,
+    "calls": "35 11 14 8 35 3",
+    "file": "hls_hotbm.h",
+    "fileloc": 209,
+    "instructions": 107,
+    "loads": {
+      "G": 4,
+      "L": 8
+    },
+    "name": "sin_or_cos<float>",
+    "stores": {
+      "L": 11
+    },
+    "total_instructions": 393
+  },
+  "7": {
+    "basicblocks": 5,
+    "calls": "",
+    "file": "de_chebyshev_chaos_hls_funcs.cpp",
+    "fileloc": 242,
+    "instructions": 41,
+    "loads": {
+      "G": 1,
+      "L": 4
+    },
+    "name": "Rand_Seq_Integer",
+    "stores": {
+      "G": 1,
+      "L": 4
+    },
+    "total_instructions": 41
+  },
+  "8": {
+    "basicblocks": 5,
+    "calls": "24 24 29 3",
+    "file": "x_hls_float_utils.h",
+    "fileloc": 256,
+    "instructions": 55,
+    "name": "scaled_fixed2ieee<29, 1>",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 79
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "15",
+    "file": "sincoshotbmfloat.cpp",
+    "fileloc": 12,
+    "instructions": 2,
+    "name": "cos",
+    "total_instructions": 397
+  }
+}

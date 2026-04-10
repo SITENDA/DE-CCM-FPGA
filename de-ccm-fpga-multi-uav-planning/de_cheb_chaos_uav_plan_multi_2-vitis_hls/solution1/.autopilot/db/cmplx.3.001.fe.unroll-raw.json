@@ -1,0 +1,446 @@
+{
+  "0": {
+    "basicblocks": 667,
+    "calls": "27 2 22 11 21 17 13 11 24 17 13 11 11 11 11 13 13 17 13 11 17 13 11 11 13 32 22 9 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13",
+    "file": "de_cheb_chaos_uav_plan.cpp",
+    "fileloc": 15,
+    "instructions": 2623,
+    "loads": {
+      "G": 31,
+      "L": 20
+    },
+    "name": "de_cheb_chaos_uav_plan",
+    "stores": {
+      "G": 8,
+      "L": 150
+    },
+    "total_instructions": 18473
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "16",
+    "file": "hls_fabs.h",
+    "fileloc": 12,
+    "instructions": 2,
+    "name": "generic_fabs<float>",
+    "total_instructions": 38
+  },
+  "10": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_range_redux.h",
+    "fileloc": 373,
+    "instructions": 16,
+    "loads": {
+      "G": 1
+    },
+    "name": "table_lookup_4oPi_hotbm<23, 29>",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 16
+  },
+  "11": {
+    "basicblocks": 1,
+    "calls": "18",
+    "file": "lib_floatconversion.cpp",
+    "fileloc": 51,
+    "instructions": 2,
+    "name": "__hls_fptosi_float_i32",
+    "total_instructions": 151
+  },
+  "12": {
+    "basicblocks": 77,
+    "calls": "",
+    "file": "hls_hotbm_float.cpp",
+    "fileloc": 8,
+    "instructions": 176,
+    "loads": {
+      "G": 6,
+      "L": 6
+    },
+    "name": "sin_or_cos_approximation<29, 29>",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 176
+  },
+  "13": {
+    "basicblocks": 1,
+    "calls": "28",
+    "file": "fabsfloat.cpp",
+    "fileloc": 10,
+    "instructions": 2,
+    "name": "fabsf",
+    "total_instructions": 42
+  },
+  "14": {
+    "basicblocks": 36,
+    "calls": "25 35 12 33 25 19",
+    "file": "hls_hotbm.h",
+    "fileloc": 209,
+    "instructions": 120,
+    "loads": {
+      "G": 3,
+      "L": 10
+    },
+    "name": "sin_or_cos<float>",
+    "stores": {
+      "L": 9
+    },
+    "total_instructions": 681
+  },
+  "15": {
+    "basicblocks": 5,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 336,
+    "instructions": 10,
+    "name": "set_mantissa",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 10
+  },
+  "16": {
+    "basicblocks": 1,
+    "calls": "25 19",
+    "file": "hls_copysign.h",
+    "fileloc": 10,
+    "instructions": 7,
+    "name": "generic_copysign<float>",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 36
+  },
+  "17": {
+    "basicblocks": 1,
+    "calls": "26",
+    "file": "sincoshotbmfloat.cpp",
+    "fileloc": 31,
+    "instructions": 2,
+    "name": "sin",
+    "total_instructions": 687
+  },
+  "18": {
+    "basicblocks": 1,
+    "calls": "7",
+    "file": "hls_case_IEEE754.h",
+    "fileloc": 116,
+    "instructions": 2,
+    "name": "generic_cast_IEEE754<int, float>",
+    "total_instructions": 149
+  },
+  "19": {
+    "basicblocks": 1,
+    "calls": "29",
+    "file": "x_hls_utils.h",
+    "fileloc": 346,
+    "instructions": 2,
+    "name": "to_ieee",
+    "total_instructions": 21
+  },
+  "2": {
+    "basicblocks": 7,
+    "calls": "6 32",
+    "file": "initialize_population.cpp",
+    "fileloc": 3,
+    "instructions": 22,
+    "name": "initialize_population",
+    "stores": {
+      "G": 1
+    },
+    "total_instructions": 742
+  },
+  "20": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_normalize.h",
+    "fileloc": 79,
+    "instructions": 2,
+    "name": "clz",
+    "total_instructions": 2
+  },
+  "21": {
+    "basicblocks": 654,
+    "calls": "",
+    "file": "random_sequence_generator.cpp",
+    "fileloc": 43,
+    "instructions": 2216,
+    "loads": {
+      "L": 259
+    },
+    "name": "Rand_Seq_Integer",
+    "stores": {
+      "L": 387
+    },
+    "total_instructions": 2216
+  },
+  "22": {
+    "basicblocks": 15,
+    "calls": "",
+    "file": "stream_data_out.cpp",
+    "fileloc": 136,
+    "instructions": 66,
+    "loads": {
+      "L": 1
+    },
+    "name": "pack_individual_bits",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 66
+  },
+  "23": {
+    "basicblocks": 1,
+    "calls": "14",
+    "file": "hls_hotbm_float.cpp",
+    "fileloc": 122,
+    "instructions": 2,
+    "name": "sin",
+    "total_instructions": 683
+  },
+  "24": {
+    "basicblocks": 1,
+    "calls": "5",
+    "file": "lib_floatconversion.cpp",
+    "fileloc": 65,
+    "instructions": 2,
+    "name": "__hls_fptoui_float_i32",
+    "total_instructions": 134
+  },
+  "25": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 283,
+    "instructions": 8,
+    "name": "fp_struct",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 8
+  },
+  "26": {
+    "basicblocks": 1,
+    "calls": "23",
+    "file": "sincoshotbmfloat.cpp",
+    "fileloc": 9,
+    "instructions": 2,
+    "name": "sin",
+    "total_instructions": 685
+  },
+  "27": {
+    "basicblocks": 1091,
+    "calls": "",
+    "file": "load_environment_from_stream.cpp",
+    "fileloc": 4,
+    "instructions": 3166,
+    "loads": {
+      "G": 9,
+      "L": 19
+    },
+    "name": "load_environment_from_stream",
+    "stores": {
+      "G": 1298,
+      "L": 6
+    },
+    "total_instructions": 3166
+  },
+  "28": {
+    "basicblocks": 1,
+    "calls": "1",
+    "file": "fabsfloat.cpp",
+    "fileloc": 6,
+    "instructions": 2,
+    "name": "fabs",
+    "total_instructions": 40
+  },
+  "29": {
+    "basicblocks": 1,
+    "calls": "4",
+    "file": "x_hls_utils.h",
+    "fileloc": 322,
+    "instructions": 5,
+    "loads": {
+      "L": 1
+    },
+    "name": "to_float",
+    "total_instructions": 19
+  },
+  "3": {
+    "basicblocks": 49,
+    "calls": "25 30 31 31 8",
+    "file": "hls_case_IEEE754.h",
+    "fileloc": 65,
+    "instructions": 100,
+    "loads": {
+      "L": 3
+    },
+    "name": "generic_cast_IEEE754<unsigned int, AP_TRN_ZERO, float>",
+    "total_instructions": 130
+  },
+  "30": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 340,
+    "instructions": 11,
+    "loads": {
+      "L": 1
+    },
+    "name": "mantissa",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 11
+  },
+  "31": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 316,
+    "instructions": 4,
+    "loads": {
+      "L": 1
+    },
+    "name": "expv",
+    "total_instructions": 4
+  },
+  "32": {
+    "basicblocks": 62,
+    "calls": "",
+    "file": "CalculateMultiObjectiveFitness.cpp",
+    "fileloc": 3,
+    "instructions": 447,
+    "loads": {
+      "G": 12,
+      "L": 20
+    },
+    "name": "CalculateMultiObjectiveFitness_HLS",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 447
+  },
+  "33": {
+    "basicblocks": 56,
+    "calls": "20 20 15 19",
+    "file": "x_hls_float_utils.h",
+    "fileloc": 256,
+    "instructions": 158,
+    "loads": {
+      "L": 10
+    },
+    "name": "scaled_fixed2ieee<29, 1>",
+    "stores": {
+      "L": 11
+    },
+    "total_instructions": 193
+  },
+  "34": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_normalize.h",
+    "fileloc": 69,
+    "instructions": 5,
+    "name": "clz<29, 58, 0>",
+    "total_instructions": 5
+  },
+  "35": {
+    "basicblocks": 48,
+    "calls": "25 31 10 34",
+    "file": "hls_range_redux.h",
+    "fileloc": 431,
+    "instructions": 122,
+    "loads": {
+      "L": 7
+    },
+    "name": "range_redux_payne_hanek_hotbm<29, float, 29, 29>",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 155
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 309,
+    "instructions": 14,
+    "loads": {
+      "L": 4
+    },
+    "name": "data",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 14
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "3",
+    "file": "hls_case_IEEE754.h",
+    "fileloc": 116,
+    "instructions": 2,
+    "name": "generic_cast_IEEE754<unsigned int, float>",
+    "total_instructions": 132
+  },
+  "6": {
+    "basicblocks": 63,
+    "calls": "",
+    "file": "GenerateIndividual.cpp",
+    "fileloc": 3,
+    "instructions": 273,
+    "loads": {
+      "G": 36,
+      "L": 1
+    },
+    "name": "GenerateIndividual_HLS",
+    "stores": {
+      "G": 2,
+      "L": 1
+    },
+    "total_instructions": 273
+  },
+  "7": {
+    "basicblocks": 58,
+    "calls": "25 30 31 31 8",
+    "file": "hls_case_IEEE754.h",
+    "fileloc": 12,
+    "instructions": 117,
+    "loads": {
+      "L": 3
+    },
+    "name": "generic_cast_IEEE754<int, AP_TRN_ZERO, float>",
+    "total_instructions": 147
+  },
+  "8": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 349,
+    "instructions": 3,
+    "loads": {
+      "L": 1
+    },
+    "name": "__signbit",
+    "total_instructions": 3
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "stream_data_out.cpp",
+    "fileloc": 61,
+    "instructions": 550,
+    "loads": {
+      "L": 19
+    },
+    "name": "stream_axilite_signals",
+    "stores": {
+      "L": 38
+    },
+    "total_instructions": 550
+  }
+}

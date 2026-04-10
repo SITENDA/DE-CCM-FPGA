@@ -1,0 +1,22 @@
+\begin{table*}[htbp]
+\centering
+\caption{Statistical comparison of optimization results for Dixon-Price at population size 50. The FPGA implementation is reported as DE-CCM-FPGA.}
+\label{tab:stats_pop50_dixon_price}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Algorithm & Mean & Best & Std & Mean Time & $p$-value \\
+\midrule
+PSO & 1.77298e-12 & 0.000 & 0.000 & 0.066 & 1.57052e-04 \\
+DE & 1.79194e-10 & 0.000 & 0.000 & 0.734 & 1.57052e-04 \\
+GA & 4.86166e-04 & 0.000 & 0.001 & 0.854 & 3.81058e-04 \\
+GSA & 9.69906e-01 & 0.969 & 0.001 & 1.519 & 1.57052e-04 \\
+BA & 1.85121e+00 & 0.000 & 3.871 & 0.211 & 2.26476e-01 \\
+BH & 1.62764e-09 & 0.000 & 0.000 & 0.115 & 1.57052e-04 \\
+SCA & 2.96662e-06 & 0.000 & 0.000 & 0.314 & 1.57052e-04 \\
+CICMS & 6.67998e-12 & 0.000 & 0.000 & 1.426 & 1.57052e-04 \\
+DE-CCM-FPGA & 1.30299e-02 & 0.000 & 0.017 & 0.118 & -- \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

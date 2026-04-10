@@ -1,0 +1,22 @@
+\begin{table*}[htbp]
+\centering
+\caption{Statistical comparison of optimization results for Rastrigin at population size 100. The FPGA implementation is reported as DE-CCM-FPGA.}
+\label{tab:stats_pop100_rastrigin}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Algorithm & Mean & Best & Std & Mean Time & $p$-value \\
+\midrule
+PSO & 5.98273e+01 & 2.84003e+01 & 1.50091e+01 & 1.97236e-01 & 1.57052e-04 \\
+DE & 5.90102e+01 & 4.94207e+01 & 6.45650e+00 & 1.80238e+00 & 1.57052e-04 \\
+GA & 1.42936e+01 & 1.19515e+01 & 1.49278e+00 & 1.74406e+00 & 1.57052e-04 \\
+GSA & 9.50858e-10 & -9.94959e-01 & 6.29267e-01 & 5.90097e+00 & 2.89918e-01 \\
+BA & 3.30430e+02 & 2.82746e+02 & 3.20724e+01 & 4.89158e-01 & 1.57052e-04 \\
+BH & 3.14514e+01 & 2.08999e+01 & 8.43184e+00 & 3.03673e-01 & 1.57052e-04 \\
+SCA & 4.29679e+00 & 5.01157e-05 & 8.84958e+00 & 6.59433e-01 & 1.57052e-04 \\
+CICMS & 5.07448e+00 & 3.97984e+00 & 1.21433e+00 & 3.68883e+00 & 1.57052e-04 \\
+DE-CCM-FPGA & 8.58307e-07 & 0.00000e+00 & 7.92181e-07 & 3.71458e-01 & -- \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

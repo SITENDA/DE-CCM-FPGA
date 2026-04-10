@@ -1,0 +1,52 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_Layers":"/axi_gpio_1_ip2intc_irpt:true|/rst_ps8_0_99M_peripheral_aresetn:true|/zynq_ultra_ps_e_0_pl_clk0:true|/zynq_ultra_ps_e_0_pl_resetn0:true|",
+   "Default View_ScaleFactor":"0.903448",
+   "Default View_TopLeft":"10,-282",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeInterrupt":"true",
+   "Display-PortTypeReset":"true",
+   "ExpandedHierarchyInLayout":"",
+   "Interfaces View_Layers":"/axi_gpio_1_ip2intc_irpt:false|/rst_ps8_0_99M_peripheral_aresetn:false|/zynq_ultra_ps_e_0_pl_clk0:false|/zynq_ultra_ps_e_0_pl_resetn0:false|",
+   "Interfaces View_ScaleFactor":"1.0",
+   "Interfaces View_TopLeft":"-355,-356",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 TLS
+#  -string -flagsOSRD
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 3 -x 1050 -y 160 -defaultsOSRD
+preplace inst rst_ps8_0_99M -pg 1 -lvl 1 -x 200 -y 210 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 7 -x 2520 -y 200 -defaultsOSRD
+preplace inst output_fifo -pg 1 -lvl 6 -x 2220 -y 160 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 4 -x 1550 -y 110 -defaultsOSRD
+preplace inst axi_smc_1 -pg 1 -lvl 2 -x 580 -y 130 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 2 -x 580 -y 520 -defaultsOSRD
+preplace inst input_fifo -pg 1 -lvl 4 -x 1550 -y 320 -defaultsOSRD
+preplace inst de_cheb_chaos_uav_pl_1 -pg 1 -lvl 5 -x 1910 -y 150 -defaultsOSRD
+preplace netloc axi_dma_0_mm2s_introut 1 1 7 420 260 NJ 260 1350J 220 1710J 50 NJ 50 NJ 50 2730
+preplace netloc axi_dma_0_s2mm_introut 1 1 7 430 270 NJ 270 1390J 230 1690J 270 NJ 270 2340J 70 2690
+preplace netloc de_cheb_chaos_uav_pl_1_interrupt 1 1 5 440 280 NJ 280 1400J 240 NJ 240 2080
+preplace netloc rst_ps8_0_99M_interconnect_aresetn 1 1 3 380 320 NJ 320 NJ
+preplace netloc rst_ps8_0_99M_peripheral_aresetn 1 1 6 400 250 740J 60 1370 190 1740 260 2090 260 NJ
+preplace netloc xlconcat_0_dout 1 2 1 750 190n
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 0 7 20 110 390 240 720 50 1380 210 1730 250 2100 240 2350
+preplace netloc zynq_ultra_ps_e_0_pl_resetn0 1 0 4 10 100 410J 230 730J 70 1350
+preplace netloc axi_dma_0_M_AXIS_MM2S 1 3 5 1410 200 1690J 40 NJ 40 NJ 40 2710
+preplace netloc axi_dma_0_M_AXI_MM2S 1 1 7 420 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 2740
+preplace netloc axi_dma_0_M_AXI_S2MM 1 1 7 440 30 NJ 30 NJ 30 NJ 30 NJ 30 NJ 30 2700
+preplace netloc axi_dma_0_M_AXI_SG 1 1 7 430 20 NJ 20 NJ 20 NJ 20 NJ 20 NJ 20 2720
+preplace netloc axi_smc_1_M00_AXI 1 2 1 N 130
+preplace netloc axi_smc_M00_AXI 1 4 3 1700J 60 NJ 60 2350
+preplace netloc axi_smc_M01_AXI 1 4 1 N 120
+preplace netloc axis_data_fifo_0_M_AXIS 1 6 1 N 160
+preplace netloc de_cheb_chaos_uav_pl_1_out_stream 1 5 1 N 140
+preplace netloc input_fifo_M_AXIS 1 4 1 1720 140n
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM0_LPD 1 3 1 1360 90n
+levelinfo -pg 1 -10 200 580 1050 1550 1910 2220 2520 2760
+pagesize -pg 1 -db -bbox -sgen -10 0 2760 600
+"
+}
+{
+   "da_axi4_cnt":"7",
+   "da_board_cnt":"1",
+   "da_bram_cntlr_cnt":"2",
+   "da_clkrst_cnt":"3"
+}
